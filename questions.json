@@ -1,610 +1,520 @@
 {
   "days": [
     {
-      "date": "2026-10-31",
+      "date": "2026-11-12",
       "locations": [
         {
           "answer": "Victoria",
-          "province": "BC",
+          "province": "British Columbia",
           "lat": 48.428,
           "lon": -123.365,
-          "question": "For 1991–2020, the reported average annual snowfall here was 38.6 cm. Nearby mountains shelter this coastal city from much of the Pacific rain.",
+          "question": "From 1991–2020, this location averaged 38.6 cm of snow per year, that might explain why so many people retire here.",
           "clues": [
-            "It is noticeably drier than its mainland neighbour, Vancouver.",
-            "A château-style hotel on the Inner Harbour is known for afternoon tea, and the nearby legislature is outlined in lights at night.",
-            "Find British Columbia’s capital, at the southern tip of Vancouver Island."
+            "Nearby mountains shield it from much of the Pacific rain, so it is noticeably drier than its mainland neighbour.",
+            "A grand château-style hotel on the Inner Harbour is famous for its afternoon tea, and the nearby legislature building is outlined in thousands of lights at night.",
+            "The second largest city, by population, in British Columbia."
           ],
-          "reveal": "Victoria is known as the City of Gardens. Hanging flower baskets brighten its streets in summer, and Butchart Gardens is nearby.",
+          "reveal": "The city leans hard into its “City of Gardens” image, with hanging flower baskets and the famous Butchart Gardens nearby.",
+          "sources": []
+        },
+        {
+          "answer": "Midale",
+          "province": "Saskatchewan",
+          "lat": 49.397,
+          "lon": -103.402,
+          "question": "On July 5, 1937, this small Prairie town reached 45°C. It was tied for Canada’s highest recorded temperature until 2021.",
+          "clues": [
+            "While I’m sure the grass was yellow, this is not Yellow Grass.",
+            "The town’s name begins with a word that’s short for “middle”.",
+            "Head along Highway 39 between Weyburn and Estevan."
+          ],
+          "reveal": "Midale and Yellow Grass shared the national heat record for 84 years, before Lytton exceeded it in June 2021.",
           "sources": [
-            "https://climate.weather.gc.ca/climate_normals/index_e.html"
+            "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html"
           ]
         },
         {
-          "answer": "Churchill",
-          "province": "MB",
-          "lat": 58.768,
-          "lon": -94.165,
-          "question": "Long, cold winters shape this subarctic community. In autumn, polar bears wait along the coast for sea ice to form so they can return to hunting on the ice.",
+          "answer": "Pangnirtung",
+          "province": "Nunavut",
+          "lat": 66.145,
+          "lon": -65.712,
+          "question": "In June 2008, heavy rain and melting snow helped undermine a bridge in this Arctic community. Erosion reached into frozen ground beside a river, disrupting the route used for essential services.",
           "clues": [
-            "Beluga whales gather in the nearby river estuary each summer, and a railway reaches the town’s seaport.",
-            "Visitors come in autumn to watch polar bears gather along the western coast of Hudson Bay.",
-            "Find the Manitoba town on Hudson Bay with a railway connection but no highway connecting it to the south."
+            "Look in the eastern Canadian Arctic.",
+            "It is a gateway to Auyuittuq National Park, reached through Cumberland Sound.",
+            "Find the community beside a Baffin Island fiord, where the Duval River reaches the water."
           ],
-          "reveal": "Churchill is known as the Polar Bear Capital of the World. Flooding washed out its rail connection in 2017; service returned in 2018. With no highway connection to the south, the disruption affected groceries and other supplies as well as travel.",
+          "reveal": "Pangnirtung’s bridge failure shows why Arctic infrastructure depends on both water and ground conditions. The 2008 event damaged the bridge approaches, not just the bridge deck. The nearby landscape is also known for steep mountains and access to Auyuittuq National Park.",
           "sources": [
-            "https://tsb.gc.ca/eng/rapports-reports/rail/2018/r18w0237/r18w0237.html",
-            "https://www.canada.ca/en/prairies-economic-development/corporate/transparency/audit-evaluation/evaluation-restoring-rail-service-churchill-initiative.html",
-            "https://www.travelmanitoba.com/manitoba-north/places/churchill/"
-          ]
-        },
-        {
-          "answer": "Dawson City",
-          "province": "YT",
-          "lat": 64.06,
-          "lon": -139.433,
-          "question": "With short winter days and long summer evenings, this Yukon location reportedly averaged 13.5 days per year with a minimum temperature below −40°C during 1991–2020.",
-          "clues": [
-            "Wooden boardwalks and false-front buildings preserve its gold-rush appearance.",
-            "Its population surged in the late 1890s after gold was found in the surrounding creeks.",
-            "Find the town where the Klondike River meets the Yukon River."
-          ],
-          "reveal": "Dawson City was Yukon’s capital until 1953. A local bar is known for the Sourtoe Cocktail, served with a preserved human toe. Beneath the historic buildings is another story: Ruby’s Place was temporarily moved in 2018 while a new foundation was installed to reduce its vulnerability to thawing permafrost.",
-          "sources": [
-            "https://climate.weather.gc.ca/climate_normals/index_e.html",
-            "https://www.canada.ca/en/library-archives/collection/engage-learn/podcasts/recollections/episode-001.html",
-            "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=770"
+            "https://www.cambridge.org/core/journals/polar-record/article/abs/when-the-river-started-underneath-the-land-social-constructions-of-a-severe-weather-event-in-pangnirtung-nunavut-canada/D30E23FB626987DE3CF26EF206ABE1FF"
           ]
         }
       ]
     },
     {
-      "date": "2026-11-01",
+      "date": "2026-11-13",
+      "locations": [
+        {
+          "answer": "Churchill",
+          "province": "Manitoba",
+          "lat": 58.768,
+          "lon": -94.165,
+          "question": "In 2017, flood damage cut the railway serving this port community. With no highway as backup, the washed-out track became a problem for groceries as well as travel. Which community?",
+          "clues": [
+            "The railway is owned by Arctic Gateway Group, a partnership of 41 Indigenous and northern communities, including 29 First Nations.",
+            "Belugas gather in its river estuary in summer.",
+            "This is Canada’s only Arctic deepwater seaport serviced by rail."
+          ],
+          "reveal": "Churchill relies on a railway for an overland connection to the south. In 2017, flooding produced 23 washouts between Gillam and Churchill. Disruptions affected the movement and cost of everyday supplies.",
+          "sources": [
+            "https://tsb.gc.ca/eng/rapports-reports/rail/2018/r18w0237/r18w0237.html",
+            "https://www.arcticgateway.com/about"
+          ]
+        },
+        {
+          "answer": "North Rustico",
+          "province": "Prince Edward Island",
+          "lat": 46.459,
+          "lon": -63.313,
+          "question": "Fiona damaged this small fishing harbour in 2022. Lobster boats shelter along a coast of sandy beaches the colour of rust… a big hint that might help you name the place, too.",
+          "clues": [
+            "Look on the island province where red soil is as familiar a sight as potato fields.",
+            "This north-shore fishing community has Acadian roots dating back to around 1790. Islanders often call it “The Crick.”",
+            "Look just east of Cavendish, and don’t forget about that “rust” clue at the beginning!"
+          ],
+          "reveal": "North Rustico’s harbour is part of PEI’s coast affected by Hurricane Fiona.",
+          "sources": [
+            "https://climatedata.ca/resource/guidance-on-using-relative-sea-level-change-datasets/"
+          ]
+        },
+        {
+          "answer": "Dawson Creek",
+          "province": "British Columbia",
+          "lat": 55.760555,
+          "lon": -120.235558,
+          "question": "Add an apostrophe and an “s” to this city’s name and you have a 1990s teen drama. Here, winter temperatures fall well below freezing, and “Mile Zero” marks the start of a long drive north.",
+          "clues": [
+            "You’re in British Columbia, but on the Prairie side.",
+            "Look in the Peace region, near the Alberta border. A highway built during the Second World War begins here and heads toward Alaska.",
+            "You’re looking for the city at the start of the Alaska Highway—not the similarly named gold-rush town in Yukon."
+          ],
+          "reveal": "Dawson Creek, British Columbia, marks the start of the Alaska Highway, built during the Second World War. East of the Rockies, its inland setting brings much colder winters than coastal B.C. And the TV connection? Just coincidence. Dawson’s Creek the show takes place in fictional Capeside, Massachusetts.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dawson_Creek"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
       "locations": [
         {
           "answer": "St. John’s",
-          "province": "NL",
+          "province": "Newfoundland and Labrador",
           "lat": 47.562,
           "lon": -52.713,
-          "question": "Fog, cloud and strong winds are familiar features of this Atlantic coastal capital. Its sheltered harbour contrasts with the exposed headlands nearby.",
+          "question": "Fog, cloud and wind dominate here, and it ranks among the foggiest and windiest major cities in the country.",
           "clues": [
-            "Guglielmo Marconi reported receiving a transatlantic wireless signal on a hill above the harbour in 1901.",
-            "Signal Hill overlooks the harbour, while George Street is known for its concentration of pubs.",
-            "Find the capital of Newfoundland and Labrador, known for colourful row houses."
+            "Guglielmo Marconi received the first transatlantic wireless signal on a hill overlooking the harbour in 1901.",
+            "Signal Hill overlooks the harbour, and George Street is known for having many pubs packed into a short stretch.",
+            "The capital of Newfoundland and Labrador, with brightly painted row houses."
           ],
-          "reveal": "Nearby Cape Spear is Canada’s easternmost point. The colourful downtown houses are often called Jellybean Row, although the nickname refers to more than a single street.",
+          "reveal": "The nearby Cape Spear is the easternmost point of Canada. The colourful downtown houses are nicknamed “Jellybean Row.”",
           "sources": []
-        },
-        {
-          "answer": "Medicine Hat",
-          "province": "AB",
-          "lat": 50.041,
-          "lon": -110.677,
-          "question": "Hot days do not always mean humid days. For 1991–2020, this dry Prairie city reportedly averaged about 26 days above 30°C each year, but only about four days with humidex above 35.",
-          "clues": [
-            "Look in the dry southeast of Alberta, close to the Saskatchewan border.",
-            "A landmark teepee, about twenty storeys tall, overlooks the city.",
-            "Find the city on the South Saskatchewan River, east of Lethbridge and southwest of Swift Current."
-          ],
-          "reveal": "Natural gas helped build Medicine Hat and gave it the nickname The Gas City. Its large Saamis Tepee provides a very different landmark from the gas fields and industrial sites associated with that history.",
-          "sources": [
-            "https://climate.weather.gc.ca/climate_normals/index_e.html"
-          ]
-        },
-        {
-          "answer": "Resolute",
-          "province": "NU",
-          "lat": 74.697,
-          "lon": -94.83,
-          "question": "A polar desert with little precipitation and a long winter night: this location reportedly averaged only 93 days per year with a daily maximum above 0°C during 1991–2020.",
-          "clues": [
-            "Its Inuktitut name, Qausuittuq, is often translated as “the place with no dawn.”",
-            "The community sits on a gravel-covered, treeless plain and is a staging point for High Arctic research.",
-            "Find the hamlet on Cornwallis Island in Nunavut, on the north side of Barrow Strait."
-          ],
-          "reveal": "Resolute’s airport makes the community an important stop for Arctic flights and research expeditions travelling farther north.",
-          "sources": [
-            "https://climate.weather.gc.ca/climate_normals/index_e.html"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-02",
-      "locations": [
-        {
-          "answer": "Thunder Bay",
-          "province": "ON",
-          "lat": 48.381,
-          "lon": -89.247,
-          "question": "Cold winters and large seasonal temperature swings meet the influence of an enormous lake here. In summer, the waterfront can stay cooler than areas farther inland.",
-          "clues": [
-            "Across the bay, a rock formation resembles a person lying on their back.",
-            "The city ships Prairie grain, and nearby Kakabeka Falls is sometimes called Niagara of the North.",
-            "Find the northwestern Ontario city on Lake Superior, beside the Sleeping Giant."
-          ],
-          "reveal": "Terry Fox ended his Marathon of Hope near Thunder Bay in 1980 after his cancer returned. A memorial overlooking the area honours his cross-country run.",
-          "sources": []
-        },
-        {
-          "answer": "Osoyoos",
-          "province": "BC",
-          "lat": 49.033,
-          "lon": -119.467,
-          "question": "Hot, dry summers support sagebrush and cacti around this town. During 1991–2020, it reportedly averaged about 15 days per year with a maximum above 35°C.",
-          "clues": [
-            "Orchards, vineyards and roadside fruit stands surround the town; Nk’Mip Desert Cultural Centre interprets the local landscape.",
-            "A lake crosses the nearby international border, and rattlesnakes live in the surrounding hills.",
-            "Find the town at the southern end of British Columbia’s Okanagan Valley, beside the U.S. border."
-          ],
-          "reveal": "Osoyoos is often described as Canada’s pocket desert. Its dry grasslands and shrublands are part of the South Okanagan landscape; they are not a northern extension of the Sonoran Desert.",
-          "sources": [
-            "https://climate.weather.gc.ca/climate_normals/index_e.html"
-          ]
-        },
-        {
-          "answer": "SGang Gwaay, Haida Gwaii",
-          "province": "BC",
-          "lat": 52.098,
-          "lon": -131.217,
-          "question": "Cool, wet marine weather shapes this island village site off British Columbia’s north coast, where carved cedar poles face the sea.",
-          "clues": [
-            "The site is in Gwaii Haanas, in the southern part of Haida Gwaii.",
-            "It is a UNESCO World Heritage Site known for standing cedar poles and the remains of longhouses.",
-            "Find SGang Gwaay on Anthony Island, off the southwestern side of Moresby Island."
-          ],
-          "reveal": "SGang Gwaay preserves evidence of Haida village life and remains culturally significant to the Haida Nation. The wider archipelago’s official name changed from the Queen Charlotte Islands to Haida Gwaii in 2010.",
-          "sources": []
-        }
-      ]
-    },
-    {
-      "date": "2026-11-03",
-      "locations": [
-        {
-          "answer": "Winnipeg",
-          "province": "MB",
-          "lat": 49.895,
-          "lon": -97.138,
-          "question": "Large seasonal temperature swings are familiar here: cold winters contrast with warm summers that can be humid. Mosquitoes are a familiar part of summer too.",
-          "clues": [
-            "The Canadian Museum for Human Rights stands near the meeting of two rivers.",
-            "A golden figure stands on top of the provincial legislative building.",
-            "Find Manitoba’s capital at the junction of the Red and Assiniboine rivers."
-          ],
-          "reveal": "The bear that inspired Winnie-the-Pooh was named Winnipeg, or Winnie. Harry Colebourn bought the cub in White River, Ontario, in 1914 and named her after his adopted home city, Winnipeg.",
-          "sources": []
-        },
-        {
-          "answer": "Yellowknife",
-          "province": "NT",
-          "lat": 62.454,
-          "lon": -114.377,
-          "question": "A relatively dry subarctic climate brings long, cold winters and summer nights with very little darkness. Clear winter skies can make this a good place to look for the northern lights.",
-          "clues": [
-            "Houseboats sit on the bay, and a local street is named Ragged Ass Road.",
-            "The city is on the north side of Great Slave Lake.",
-            "Find the capital of the Northwest Territories, beside Yellowknife Bay."
-          ],
-          "reveal": "Yellowknife combines an urban centre with lake-based travel. In winter, an ice road links the city with Dettah; its opening and operating conditions depend on the ice.",
-          "sources": []
-        },
-        {
-          "answer": "Alert",
-          "province": "NU",
-          "lat": 82.501,
-          "lon": -62.349,
-          "question": "Below-freezing conditions dominate most of the year here. For 1991–2020, the reported July daily mean temperature was just 3.9°C.",
-          "clues": [
-            "Military operations and atmospheric and weather observations take place on Ellesmere Island.",
-            "The remote station depends on air transport for regular resupply.",
-            "Find the permanently inhabited station at the northeastern end of Ellesmere Island, roughly 800 km from the North Pole."
-          ],
-          "reveal": "Alert was named after HMS Alert, a ship associated with the British Arctic expedition of the 1870s. The station’s location makes it valuable for observations of the High Arctic atmosphere.",
-          "sources": [
-            "https://climate.weather.gc.ca/climate_normals/index_e.html"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-04",
-      "locations": [
-        {
-          "answer": "Sudbury",
-          "province": "ON",
-          "lat": 46.491,
-          "lon": -80.993,
-          "question": "Cold, snowy winters and warm summers shape this northern Ontario city. Numerous lakes are scattered among rocky outcrops and former mining landscapes.",
-          "clues": [
-            "Its Science North centre has a distinctive snowflake-shaped design.",
-            "A giant replica of a Canadian coin stands at a local attraction.",
-            "Find the northern Ontario city known for nickel mining and the Big Nickel."
-          ],
-          "reveal": "The Sudbury Basin is associated with an ancient meteorite impact. Apollo astronauts trained in the region in the early 1970s, using its geology to prepare for work on the Moon.",
-          "sources": []
-        },
-        {
-          "answer": "Tofino",
-          "province": "BC",
-          "lat": 49.153,
-          "lon": -125.906,
-          "question": "A wet Pacific coast climate brings frequent rain and relatively mild winters to this small community. Ocean storms are part of its winter identity.",
-          "clues": [
-            "It is a centre for surfing, and gray whales migrate past the coast in spring.",
-            "Surfers wear wetsuits year-round, while winter visitors come to watch storms from shore.",
-            "Find the town at the end of Highway 4 on Vancouver Island’s west coast, northwest of Ucluelet."
-          ],
-          "reveal": "Tofino sits beside Clayoquot Sound and near Pacific Rim National Park Reserve. Despite its wet reputation, its water system can face low summer flows when visitor demand is high. Drinking water comes from four rain-fed creeks on Meares Island.",
-          "sources": [
-            "https://talktofino.ca/water",
-            "https://tofino.ca/our-community/"
-          ]
-        },
-        {
-          "answer": "Hopewell Rocks",
-          "province": "NB",
-          "lat": 45.823,
-          "lon": -64.576,
-          "question": "Cool marine air and fog can affect this Bay of Fundy shoreline. But the most noticeable change over a few hours is the position of the water, not the weather.",
-          "clues": [
-            "Tall rock pillars topped with trees stand exposed at low tide and are surrounded by water at high tide.",
-            "The formations are nicknamed flowerpots, and visitors can walk on the seabed when the tide is out.",
-            "Find the rock formations near Hopewell Cape, New Brunswick, south of Moncton on the western side of the upper Bay of Fundy."
-          ],
-          "reveal": "The Bay of Fundy is known for very large tides, with the range reaching about 16 metres in parts of the bay. There are typically two high tides and two low tides per lunar day. The tidal range at Hopewell Rocks varies with the date.",
-          "sources": []
-        }
-      ]
-    },
-    {
-      "date": "2026-11-05",
-      "locations": [
-        {
-          "answer": "Goderich",
-          "province": "ON",
-          "lat": 43.742,
-          "lon": -81.71,
-          "question": "A summer tornado crossed a Great Lakes harbour and struck this town’s centre in August 2011. Its streets lead toward a courthouse inside a “square” that is not actually square. Where are you?",
-          "clues": [
-            "Look on the eastern shore of one of the Great Lakes, in southwestern Ontario.",
-            "The downtown street plan has an octagonal centre. Freighters visit the harbour beside a salt mine.",
-            "Find the town at the mouth of the Maitland River, on Lake Huron."
-          ],
-          "reveal": "Goderich’s central “Square” is an octagon. The August 21, 2011 tornado was rated F3 and damaged both the harbour area and the town centre. The lakefront and unusual street plan offer two different ways to work out the location.",
-          "sources": [
-            "https://cdd.publicsafety.gc.ca/dtpg-eng.aspx?cultureCode=en-Ca&eventId=1028&eventTypes=%27TO%27&normalizedCostYear=1",
-            "https://www.exploregoderich.ca/explore-play/the-square/",
-            "https://www.exploregoderich.ca/explore-play/beaches-and-waterfront/"
-          ]
         },
         {
           "answer": "Pincher Creek",
-          "province": "AB",
+          "province": "Alberta",
           "lat": 49.486,
           "lon": -113.951,
-          "question": "Winter here does not always stay winter. Warm, dry winds descending from the Rockies can interrupt the cold, while wind turbines make use of the exposed foothills. Find this southern Prairie town.",
+          "question": "In this self-described “Wind Capital of Canada,” warm, dry winds can interrupt a winter freeze. Which town are we looking for?",
           "clues": [
-            "You are east of the Continental Divide, where Chinook winds reach the plains.",
+            "Look where the foothills meet the Prairies.",
             "This is southwestern Alberta, south of the Crowsnest Highway.",
-            "Look just south of Highway 3, between Crowsnest Pass and Fort Macleod; the town’s name begins with a tool for gripping."
+            "Find the town just south of Highway 3. Its two-word name pairs a gripping tool with a small stream."
           ],
-          "reveal": "Pincher Creek sits where mountain weather meets the plains. Descending air warms and dries, helping explain its Chinooks. The town also highlights wind energy as part of its local identity: the same geography that changes a winter day can help generate electricity.",
+          "reveal": "Pincher Creek sits where mountain weather meets the plains. Descending air warms and dries, helping explain its Chinooks. The town also highlights wind energy as part of its local identity.",
           "sources": [
             "https://pinchercreek.ca/content.php?p=38"
           ]
         },
         {
-          "answer": "Pangnirtung",
-          "province": "NU",
-          "lat": 66.145,
-          "lon": -65.712,
-          "question": "In June 2008, heavy rain and melting snow helped undermine a bridge in this Arctic community. Erosion reached into frozen ground beside a river, disrupting the route used for essential services. Find the community beside a Baffin Island fiord.",
+          "answer": "Resolute",
+          "province": "Nunavut",
+          "lat": 74.697,
+          "lon": -94.83,
+          "question": "A polar desert: very little precipitation falls, the sun stays completely below the horizon for ~90 days in winter, and it is below freezing for most of the year (averaging only 93 days with a maximum temperature above 0°C between 1991 and 2020).",
           "clues": [
-            "Look in the eastern Canadian Arctic, close to the Arctic Circle.",
-            "It is a gateway to Auyuittuq National Park, reached through Cumberland Sound.",
-            "Find the community on the south side of Pangnirtung Fiord, where the Duval River reaches the water."
+            "The Inuktitut name for the community is often translated as “the place with no dawn,” and the community sits on a gravel-covered, treeless plain.",
+            "It sits on an island in the Canadian Arctic Archipelago and serves as a staging point for High Arctic expeditions and research.",
+            "A hamlet on Cornwallis Island in Nunavut, one of the northernmost communities in Canada."
           ],
-          "reveal": "Pangnirtung’s bridge failure shows why Arctic infrastructure depends on both water and ground conditions. The 2008 event damaged the bridge approaches, not simply the bridge deck. The nearby landscape is also known for steep mountains and access to Auyuittuq National Park.",
-          "sources": [
-            "https://www.cambridge.org/core/journals/polar-record/article/abs/when-the-river-started-underneath-the-land-social-constructions-of-a-severe-weather-event-in-pangnirtung-nunavut-canada/D30E23FB626987DE3CF26EF206ABE1FF",
-            "https://www.parcs.canada.ca/pn-np/nu/auyuittuq/visit/directions"
-          ]
+          "reveal": "Because of its location and airport, it is a common stopover for Arctic flights, and researchers headed even farther north often pass through it.",
+          "sources": []
         }
       ]
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-11-17",
       "locations": [
         {
-          "answer": "North Rustico",
-          "province": "PE",
-          "lat": 46.459,
-          "lon": -63.313,
-          "question": "Fiona damaged the fishing harbour of this small north-shore community in September 2022. Lobster boats, a sandy coast and nearby red cliffs place it in a very different setting from Newfoundland’s rocky southwest coast. Find the harbour.",
+          "answer": "Winnipeg",
+          "province": "Manitoba",
+          "lat": 49.895,
+          "lon": -97.138,
+          "question": "Huge seasonal swings: bitterly cold winters, hot and humid summers, and plenty of mosquitoes. Find the place that sits at the northern tip of Tornado Alley.",
           "clues": [
-            "Look on the Gulf of St. Lawrence side of Prince Edward Island.",
-            "It is east of Cavendish, beside a section of Prince Edward Island National Park.",
-            "Find the harbour community called “North” Rustico, roughly 25 km north of Charlottetown."
+            "It's Anishinaabe name means “Muddy Waters.”",
+            "A golden boy watches over the city",
+            "This city is home to the Canadian Museum for Human Rights."
           ],
-          "reveal": "North Rustico’s harbour is part of the working coast affected by Fiona. For longer-term planning, ClimateData.ca explains that relative sea-level change includes both ocean change and land movement. Coastal flood risk is not determined by wind alone.",
-          "sources": [
-            "https://www.dfo-mpo.gc.ca/dp-pm/2026-27/index-eng.html",
-            "https://www.tourismpei.com/trip-ideas/itineraries/small-towns/north-rustico-itinerary",
-            "https://climatedata.ca/resource/guidance-on-using-relative-sea-level-change-datasets/"
-          ]
+          "reveal": "A black bear cub named Winnipeg, after the city, inspired the name Winnie-the-Pooh.",
+          "sources": []
         },
         {
-          "answer": "Midale",
-          "province": "SK",
-          "lat": 49.397,
-          "lon": -103.402,
-          "question": "On July 5, 1937, this small Prairie town and nearby Yellow Grass both reached 45°C. They shared Canada’s highest recorded temperature until 2021. Find the town that is not Yellow Grass.",
+          "answer": "Golden",
+          "province": "British Columbia",
+          "lat": 51.2978,
+          "lon": -116.9647,
+          "question": "At the ski resort above this town, summit stations average about 7.5 metres of snowfall—roughly three times the lower mountain’s total (and the reason this place is such a mecca for heliskiing.",
           "clues": [
-            "Look in the southern part of Saskatchewan, in farming and oil country.",
-            "It lies on Highway 39 between Weyburn and Estevan.",
-            "Find the town near Mainprize Regional Park, roughly halfway between those two cities."
+            "The ski resort in the opening question shares its name with a popular coffee roaster.",
+            "If your medal is this colour, then you’ve done quite well.",
+            "Here, the Kicking Horse River joins the Columbia, and the town’s name suggests something prospectors hoped to find. Where are we?"
           ],
-          "reveal": "Midale and Yellow Grass shared the national heat record for 84 years, before Lytton exceeded it in June 2021. Midale is also home to the Souris Valley Antique Association Museum and Heritage Village, where local agricultural history is preserved.",
+          "reveal": "Golden sits below Kicking Horse Mountain Resort, where summit stations report roughly three times as much snowfall as the lower mountain. Also has a fantastic burrito place that Rachel recommended to me.",
           "sources": [
-            "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html",
-            "https://www.tourismsaskatchewan.com/community/308/midale"
+            "https://www.powderhounds.com/Canada/KickingHorse/Ski-Resort.aspx"
           ]
         },
         {
           "answer": "Saint-Jean-sur-Richelieu",
-          "province": "QC",
+          "province": "Québec",
           "lat": 45.307,
           "lon": -73.262,
-          "question": "In spring 2011, snowmelt and repeated rain helped flood the river through this southern Quebec city. The water came from a basin that extends into Vermont and New York. Which city lies downstream of Lake Champlain?",
+          "question": "In spring 2011, snowmelt and persistent rain raised a lake shared by Canada and the United States. Water flowing north from that lake helped flood this city, known for a festival that fills the sky with hot-air balloons. Where are we?",
           "clues": [
-            "The river drains northward from Lake Champlain toward the St. Lawrence.",
-            "The city is southeast of Montréal, along the Richelieu River.",
-            "Find the city at the southern end of the Chambly Canal, north of the U.S. border."
+            "Look where water from a lake shared with Vermont and New York flows north toward the St. Lawrence.",
+            "Look at one end of the Chambly Canal. Its name includes the river it sits on.",
+            "Follow the Richelieu River north from the U.S. border toward a city southeast of Montréal."
           ],
-          "reveal": "Saint-Jean-sur-Richelieu was among the communities affected by the 2011 Lake Champlain–Richelieu River flood. A long flood can reflect conditions across an entire watershed, including accumulated snow and repeated rainfall far from the neighbourhoods that end up underwater.",
+          "reveal": "Saint-Jean-sur-Richelieu was among the communities affected by the 2011 Lake Champlain–Richelieu River flood.",
           "sources": [
-            "https://ijc.org/en/ijc-commissioners-visit-lake-champlain-learn-about-challenges-and-adaptation-following-2011-floods",
-            "https://www.tourisme-monteregie.qc.ca/blogue/agrement/articles/saint-jean-sur-richelieu-et-environ/"
+            "https://en.wikipedia.org/wiki/2011_Lake_Champlain_and_Richelieu_River_floods"
           ]
         }
       ]
     },
     {
-      "date": "2026-11-07",
+      "date": "2026-11-18",
       "locations": [
         {
-          "answer": "Wawa",
-          "province": "ON",
-          "lat": 47.993,
-          "lon": -84.774,
-          "question": "Heavy rain in October 2012 washed out roads around this northern Ontario town, disrupting a key route around Lake Superior. Its best-known roadside resident is a bird that never migrates. Where are you?",
+          "answer": "Thunder Bay",
+          "province": "Ontario",
+          "lat": 48.381,
+          "lon": -89.247,
+          "question": "Very cold, snowy, and grey winters with big temperature swings, while a huge lake nearby keeps the waterfront cool in summer.",
           "clues": [
-            "Look near Lake Superior’s northeastern shore.",
-            "The roadside resident is a giant goose statue.",
-            "Find the junction of Highway 17 and Highway 101, just north of Lake Superior Provincial Park."
+            "A rock formation across the bay looks like a person lying on their back.",
+            "The city is a major shipping port for prairie grain, and nearby Kakabeka Falls is nicknamed “Niagara of the North.”",
+            "A city in northwestern Ontario on the shore of Lake Superior, home of Terry Fox."
           ],
-          "reveal": "Wawa’s goose is a landmark for travellers on the Trans-Canada Highway. The 2012 washouts showed how a local rain event can disrupt a much larger transport corridor when few alternate roads exist. The town sits beside Wawa Lake, inland from Lake Superior.",
-          "sources": [
-            "https://glslcities.org/wp-content/uploads/2015/08/Fact-Sheet-Wawa-Final.pdf",
-            "https://www.destinationontario.com/en-ca/cities-towns/wawa"
-          ]
-        },
-        {
-          "answer": "Revelstoke",
-          "province": "BC",
-          "lat": 50.998,
-          "lon": -118.195,
-          "question": "July can bring summer weather in this town while snowfields remain on the nearby national park’s summit. Pacific air is forced upward over the Columbia Mountains, helping produce deep winter snow. Find the town below.",
-          "clues": [
-            "This is inland British Columbia, not the coastal mountains around Vancouver.",
-            "A nearby scenic road is called the Meadows-in-the-Sky Parkway.",
-            "Find the town on the Columbia River and Highway 1, west of Rogers Pass and east of Sicamous."
-          ],
-          "reveal": "Revelstoke illustrates how sharply climate can change with elevation. Parks Canada describes summit snow depths of five metres or more in March, while the valley loses its snow much earlier. The nearby mountain and the town share a name but not identical weather.",
-          "sources": [
-            "https://parks.canada.ca/pn-np/bc/revelstoke/visit/meteo-weather"
-          ]
-        },
-        {
-          "answer": "Sackville",
-          "province": "NB",
-          "lat": 45.897,
-          "lon": -64.368,
-          "question": "This university town added a naturalized stormwater pond after repeated flooding. The pond can hold about 40,000 cubic metres of water, and local rain gardens provide another way to slow runoff. Find the town beside the Tantramar marshes.",
-          "clues": [
-            "Look near the narrow land connection between New Brunswick and Nova Scotia.",
-            "Mount Allison University and a well-known waterfowl park are here.",
-            "Find the New Brunswick town northwest of Amherst, beside the Trans-Canada Highway."
-          ],
-          "reveal": "Sackville’s Lorne Street pond combines stormwater storage with green space. Rain gardens tackle runoff at a smaller scale by helping water soak into the ground. These are local examples of adaptation that residents can see and use, rather than infrastructure hidden below a street.",
-          "sources": [
-            "https://changingclimate.ca/map/lorne-street-naturalized-stormwater-management-pond/",
-            "https://changingclimate.ca/map/eos-eco-energy-rain-gardens-in-sackville-nb/",
-            "https://mta.ca/life-mta/athletics-fitness-and-recreation"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "locations": [
-        {
-          "answer": "Elie",
-          "province": "MB",
-          "lat": 49.902,
-          "lon": -97.759,
-          "question": "Video and damage evidence helped investigators classify a June 2007 tornado here as Canada’s first F5. The community is small; the rating was not. Find this town on the flat land west of Winnipeg.",
-          "clues": [
-            "Look along the Trans-Canada Highway in southern Manitoba.",
-            "The town lies between Winnipeg and Portage la Prairie.",
-            "Find the community about 40 km west of Winnipeg, at Highway 1 and Provincial Road 248."
-          ],
-          "reveal": "Elie’s June 22, 2007 tornado became Canada’s first documented F5. Tornado ratings describe assessed damage and associated estimated wind intensity; they are not simply readings from a nearby weather station. The event used the original Fujita scale, before Canada adopted the enhanced scale.",
-          "sources": [
-            "https://ams.confex.com/ams/24SLS/webprogram/Paper141718.html",
-            "https://cimss.ssec.wisc.edu/satellite-blog/archives/526"
-          ]
+          "reveal": "Terry Fox had to end his Marathon of Hope near here in 1980 when his cancer returned, and a memorial stands just outside the city.",
+          "sources": []
         },
         {
           "answer": "Kentville",
-          "province": "NS",
+          "province": "Nova Scotia",
           "lat": 45.078,
           "lon": -64.495,
-          "question": "On June 4, 2018, a local orchard report recorded a minimum near −1.9°C here. Young fruit was already developing, so a few cold hours mattered to growers. Find this town in an Atlantic Canadian apple-growing valley.",
+          "question": "On June 4, 2018, a local apple orchard report recorded a minimum of −1.9°C here. Young fruit was already developing, so a few cold hours mattered to growers. Find this apple-growing valley town.",
           "clues": [
-            "The valley lies on the Bay of Fundy side of Nova Scotia.",
-            "The town hosts Apple Blossom Festival events and a federal agricultural research centre.",
-            "Find the Annapolis Valley town just west of New Minas and Wolfville."
+            "Look in the Maritime province connected to New Brunswick by a narrow strip of land.",
+            "You’re in an orchard-growing valley sheltered between the North and South mountains, inland from a bay with very high tides.",
+            "Find the Annapolis Valley town west of Wolfville."
           ],
-          "reveal": "Kentville’s 2018 frost shows why a growing season cannot be described by warmth alone. The stage of fruit development and the timing of a cold night both matter. The local research centre has operated since 1911, linking the town’s identity with agricultural science.",
+          "reveal": "Known as the agricultural hub of the region, Kentville and the surrounding Annapolis Valley are famous for their apple orchards and historical connection to fruit growing. Late spring frosts, like the one recorded on June 4, 2018, are a major concern for local growers because even a few hours of sub-zero temperatures can severely damage delicate, newly formed fruitlets and devastate the season's harvest.",
           "sources": [
-            "https://www.perennia.ca/wp-content/uploads/2018/03/Orchard-Outlook-June-6-2018.pdf",
-            "https://agriculture.canada.ca/en/science/agriculture-and-agri-food-research-centres/kentville-research-and-development-centre",
-            "https://kentville.ca/signature-events/apple-blossom-festival"
+            "https://www.perennia.ca/wp-content/uploads/2018/03/Orchard-Outlook-June-6-2018.pdf"
           ]
         },
         {
           "answer": "Fort Smith",
-          "province": "NT",
+          "province": "Northwest Territories",
           "lat": 60.005,
           "lon": -111.887,
-          "question": "On June 30, 2021, the temperature reached 39.9°C here—north of 60° latitude. Boreal forest, river rapids and summer pelicans fit the location better than the treeless Arctic many people might picture. Which town?",
+          "question": "On June 30, 2021, the temperature here reached 39.9°C, which trust me is really crazy given how far north we’re talking about!",
           "clues": [
-            "Look close to the Alberta–Northwest Territories boundary.",
-            "The town lies beside the Slave River, near Wood Buffalo National Park.",
-            "Find the town immediately north of Fort Fitzgerald, Alberta, at the end of the road from Hay River."
+            "Boreal forest, river rapids and summer pelicans fit the location better than the treeless Arctic many people might picture.",
+            "The town lies near Wood Buffalo National Park.",
+            "Find the town north of Fort Fitzgerald, at the end of the road from Hay River."
           ],
-          "reveal": "Fort Smith’s 39.9°C reading featured in ECCC’s 2021 weather review. Latitude alone does not tell you how hot a summer day can become. Nearby Slave River rapids also support nesting American white pelicans—a reminder of how varied northern landscapes are.",
+          "reveal": "Fort Smith is far north, but it sits in boreal forest rather than Arctic tundra. Long summer days provide many hours of sunlight, and its inland location offers little cooling from the ocean. The 39.9°C reading was exceptional, a true reminder that places known for severe winter cold can also experience intense summer heat.",
           "sources": [
-            "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html",
-            "https://www.fortsmith.ca/visitors/explore/wildlife"
+            "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html"
           ]
         }
       ]
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-11-19",
       "locations": [
         {
+          "answer": "Tofino",
+          "province": "British Columbia",
+          "lat": 49.153,
+          "lon": -125.906,
+          "question": "Winter storms actually draw visitors into this small coastal town, while summer can bring water shortages despite the bountiful rainforest environment.",
+          "clues": [
+            "This town shares an island with British Columbia’s capital.",
+            "Look across the mountains from Port Alberni.",
+            "This town sits on a peninsula in Clayoquot Sound, near Long Beach in Pacific Rim National Park Reserve."
+          ],
+          "reveal": "Tofino draws water from four creeks on Meares Island. Summer demand and summer supply can move in opposite directions. This is a useful reminder that water availability depends on when rain falls, storage and demand—not just a place’s wet reputation.",
+          "sources": [
+            "https://talktofino.ca/water"
+          ]
+        },
+        {
+          "answer": "Sackville",
+          "province": "New Brunswick",
+          "lat": 45.897,
+          "lon": -64.368,
+          "question": "This university town added a naturalized stormwater pond after repeated flooding. The pond can hold about 40,000 cubic metres of water, and local rain gardens provide another way to slow runoff. Find the town beside the Tantramar marshes.",
+          "clues": [
+            "Mount Allison University and a well-known waterfowl park are here.",
+            "No, this place isn’t famous for manufacturing sacks. Come on!",
+            "Find this town northwest of Amherst, beside the Trans-Canada Highway."
+          ],
+          "reveal": "Sackville’s Lorne Street pond combines stormwater storage with green space. Rain gardens tackle runoff at a smaller scale by helping water soak into the ground. These are local examples of adaptation that residents can see and use, rather than infrastructure hidden below a street.",
+          "sources": [
+            "https://changingclimate.ca/map/lorne-street-naturalized-stormwater-management-pond/"
+          ]
+        },
+        {
+          "answer": "Dawson City",
+          "province": "Yukon",
+          "lat": 64.06,
+          "lon": -139.433,
+          "question": "Known for short winter days and long summer nights, this location averaged 13.5 days below −40°C per year between 1991–2020 and locals have a yearly competition to guess when ice in a nearby river will break up.",
+          "clues": [
+            "The wooden boardwalks and false-front buildings are preserved from the gold rush era.",
+            "Its population swelled to tens of thousands in the late 1890s when gold was found in a nearby creek.",
+            "The Yukon town where the Klondike River meets the Yukon River, famous for the Klondike Gold Rush."
+          ],
+          "reveal": "Dawson was the Yukon’s capital until 1953. A local bar serves the “Sourtoe Cocktail,” which contains a preserved human toe.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "locations": [
+        {
+          "answer": "Sudbury",
+          "province": "Ontario",
+          "lat": 46.491,
+          "lon": -80.993,
+          "question": "Cold, snowy winters and warm summers, with the many lakes nearby providing relief in the heat. Find the place that looks so much like the moon, NASA astronauts trained there during the Apollo missions.",
+          "clues": [
+            "The city’s science centre is housed in a snowflake-shaped building, and the region is dotted with lakes and smelter stacks, including a famously tall one.",
+            "A giant version of a Canadian coin stands at a roadside attraction here.",
+            "A city in northern Ontario known for its nickel mining."
+          ],
+          "reveal": "The Sudbury Basin is the site of an ancient meteorite impact, and Apollo astronauts trained in the area in the early 1970s.",
+          "sources": []
+        },
+        {
+          "answer": "Goderich",
+          "province": "Ontario",
+          "lat": 43.742,
+          "lon": -81.71,
+          "question": "A summer tornado crossed a Great Lakes harbour and struck this town’s centre in August 2011. Its streets lead toward a courthouse inside a “square” that is not actually square.",
+          "clues": [
+            "Look on the shore of one of the Great Lakes, in Ontario.",
+            "The downtown street plan has a distinctive octagonal shape.",
+            "A town at the mouth of the Maitland River."
+          ],
+          "reveal": "Goderich’s central “Square” is an octagon. The August 21, 2011 tornado was rated F3 and damaged both the harbour area and the town centre.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/2011_Goderich_tornado"
+          ]
+        },
+        {
           "answer": "Firvale",
-          "province": "BC",
+          "province": "British Columbia",
           "lat": 52.439,
           "lon": -126.225,
-          "question": "A ClimateData.ca case study uses this small valley community to examine days with at least 20 mm of precipitation. The practical question is whether a mountain highway’s drainage can handle future wet weather. Find the community on the road to Bella Coola.",
+          "question": "A ClimateData.ca case study uses this small valley community to examine days with at least 20 mm of precipitation. The practical question is whether a mountain highway’s drainage can handle future wet weather.",
           "clues": [
             "Look on Highway 20 in British Columbia’s Coast Mountains.",
-            "It is inland from Bella Coola, in the same river valley, east of Hagensborg.",
-            "Find Firvale, roughly 40 km east of Bella Coola by road, between Hagensborg and Stuie."
+            "It is inland from Bella Coola, in the same river valley.",
+            "Roughly 40 km east of Bella Coola by road, between Hagensborg and Stuie."
           ],
           "reveal": "Firvale appears in ClimateData.ca’s highway vulnerability case study. Counting heavy-precipitation days helps connect climate information to drainage and erosion concerns. Engineers need to consider future conditions as well as past weather when planning infrastructure that will remain in use for decades.",
           "sources": [
-            "https://climatedata.ca/assessing-highway-vulnerabilities-with-the-pievc-protocol/",
-            "https://themilepost.com/routes/chilcotin-highway-bc-highway-20/",
-            "https://mapcarta.com/24252276"
-          ]
-        },
-        {
-          "answer": "Baie-Saint-Paul",
-          "province": "QC",
-          "lat": 47.441,
-          "lon": -70.499,
-          "question": "Heavy rain on May 1, 2023, sent the Rivière du Gouffre out of its banks in this Charlevoix town. The river descends through a valley before meeting the St. Lawrence. Find the town known for its artists and galleries.",
-          "clues": [
-            "Look on the north shore of the St. Lawrence, downstream from Québec City.",
-            "It is in the western part of Charlevoix, near Route 138.",
-            "Find the town at the mouth of the Rivière du Gouffre, southwest of La Malbaie."
-          ],
-          "reveal": "Baie-Saint-Paul sits at a meeting of river, mountains and estuary. Its 2023 flood affected a community better known to many visitors for art. The event offers a local example of why a river’s upstream watershed matters to a town at its mouth.",
-          "sources": [
-            "https://www.environnement.gouv.qc.ca/climat/Faits-saillants/2023/mai.htm",
-            "https://www.baiesaintpaul.com/securite/actualites/inondations-et-retablissement",
-            "https://www.tourisme-charlevoix.com/en/charlevoix/baie-saint-paul"
-          ]
-        },
-        {
-          "answer": "Channel-Port aux Basques",
-          "province": "NL",
-          "lat": 47.57,
-          "lon": -59.137,
-          "question": "In September 2022, Fiona’s waves and storm surge destroyed homes in this coastal community. It is also a major arrival point for people travelling to Newfoundland by ferry. Find the port.",
-          "clues": [
-            "Look at Newfoundland’s southwestern tip, facing the Cabot Strait.",
-            "Its ferry connection runs to North Sydney in Nova Scotia.",
-            "Find Port aux Basques, at the western end of Newfoundland’s Trans-Canada Highway."
-          ],
-          "reveal": "Channel-Port aux Basques was among the communities most affected by Fiona’s coastal flooding. Storm surge raises water levels, while waves add further hazards at the shore. The ferry terminal also makes the town an important connection between Newfoundland and the mainland.",
-          "sources": [
-            "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2022.html",
-            "https://www.gov.nl.ca/ecc/files/1-Fiona-Presentation-Brian-Button.pdf",
-            "https://www.marineatlantic.ca/sailing-information/terminals/port-aux-basques-nl"
+            "https://climatedata.ca/assessing-highway-vulnerabilities-with-the-pievc-protocol/"
           ]
         }
       ]
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-11-23",
       "locations": [
         {
-          "answer": "Snag",
-          "province": "YT",
-          "lat": 62.354,
-          "lon": -140.404,
-          "question": "On February 3, 1947, observers at an airfield here recorded −63°C. You are looking for a former settlement and weather station near Alaska, not a present-day city. Where was this Canadian cold record measured?",
+          "answer": "Medicine Hat",
+          "province": "Alberta",
+          "lat": 50.041,
+          "lon": -110.677,
+          "question": "This self-proclaimed “sunniest city in Canada” has dry summers (averaging only 4 days with Humidex above 35 per year between 1991–2020, despite averaging 26 days above 30°C) and cold, bright winters.",
           "clues": [
-            "Look in southwestern Yukon, close to the Alaska border.",
-            "The former airfield is north of the Alaska Highway, northwest of Burwash Landing.",
-            "Find the abandoned Snag airfield, about 25 km north of the Alaska Highway and east of the international border."
+            "It is home to the world’s tallest teepee, which stands about twenty storeys high.",
+            "The South Saskatchewan River runs through this city in the southeastern part of the province.",
+            "A city in southeastern Alberta, not far from the Saskatchewan border. Despite its name, this is not where Doctor’s get their toques."
           ],
-          "reveal": "Snag’s record came from a remote airfield weather station. The instruments and observation were checked before the value was confirmed. The target is the former airfield: locating the record precisely is more useful here than searching for a modern town centre.",
+          "reveal": "Natural gas helped build the city, earning it the nickname “The Gas City.”",
+          "sources": []
+        },
+        {
+          "answer": "Hopewell Rocks",
+          "province": "New Brunswick",
+          "lat": 45.823,
+          "lon": -64.576,
+          "question": "A cool, foggy shoreline climate, with high tides and summers that stay on the mild side because of the cold water nearby. Do you think flowers grow well in this kind of climate?",
+          "clues": [
+            "Giant rock pillars topped with trees stand on the ocean floor at low tide and become islands at high tide.",
+            "The formations are nicknamed the “flowerpots,” and visitors can walk on the ocean floor at low tide.",
+            "Found on the Bay of Fundy in New Brunswick, home to the highest tides in the world."
+          ],
+          "reveal": "The bay’s tidal range can reach around 16 metres, and the water rises and falls twice a day.",
+          "sources": []
+        },
+        {
+          "answer": "Alert",
+          "province": "Nunavut",
+          "lat": 82.501,
+          "lon": -62.349,
+          "question": "Temperatures stay below freezing most of the year, with only a very short, cool summer. The average temperature in July over the 1991–2020 period was 3.9°C and ships can only access it for very short periods of the year.",
+          "clues": [
+            "The station is operated by the Canadian Armed Forces and can only be supplied by air.",
+            "It is home to a military and weather-monitoring station on Ellesmere Island.",
+            "The northernmost permanently inhabited place in the world, about 800 km from the North Pole."
+          ],
+          "reveal": "It was named after the ship HMS Alert, which wintered nearby in the 1870s.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "locations": [
+        {
+          "answer": "Wawa",
+          "province": "Ontario",
+          "lat": 47.993,
+          "lon": -84.774,
+          "question": "Heavy rain in October 2012 washed out roads around this town, disrupting a key route around Lake Superior. Its best-known roadside resident is a giant bird that never migrates. Where are you?",
+          "clues": [
+            "Look near Lake Superior’s northeastern shore.",
+            "This town boasts the largest goose statue in the world.",
+            "Find the junction with Highway 101, just north of Lake Superior Provincial Park."
+          ],
+          "reveal": "Wawa’s goose is a landmark for travellers on the Trans-Canada Highway. The 2012 washouts showed how a local rain event can disrupt a much larger transport corridor when few alternate roads exist.",
           "sources": [
-            "https://www.gi.alaska.edu/alaska-science-forum/coldest-place-north-america",
-            "https://ourairports.com/airports/CA-0348/",
-            "https://www.cahs.com/yukon-the-coldest-place.html"
+            "https://www.destinationontario.com/en-ca/cities-towns/wawa"
           ]
         },
+        {
+          "answer": "Osoyoos",
+          "province": "British Columbia",
+          "lat": 49.033,
+          "lon": -119.467,
+          "question": "Among the hottest (averaging 15 days per year above 35°C between 1991–2020) and driest places in Canada, with scrubby sagebrush, cacti and little rain.",
+          "clues": [
+            "The town is surrounded by orchards, vineyards and roadside fruit stands, and a nearby cultural centre run by the local First Nation focuses on the desert ecosystem.",
+            "Its lake is often called the warmest freshwater lake in the country, and rattlesnakes live in the hills.",
+            "A B.C. town in wine country at the southern end of the Okanagan Valley, right on the U.S. border."
+          ],
+          "reveal": "The surrounding landscape is often called Canada’s “pocket desert.” Its dry grasslands and shrublands support species found in few other parts of the country.",
+          "sources": [
+            "https://destinationosoyoos.com/wp-content/uploads/2018/06/Article-What-Desert-Is-This.pdf"
+          ]
+        },
+        {
+          "answer": "Yellowknife",
+          "province": "Northwest Territories",
+          "lat": 62.454,
+          "lon": -114.377,
+          "question": "Dry subarctic climate with long, very cold winters that can influence the colors in the sky and summers where the sun barely sets.",
+          "clues": [
+            "A community of houseboats floats on the bay, and one street is cheekily named Ragged Ass Road.",
+            "People travel here to watch the aurora borealis.",
+            "The capital of the Northwest Territories, on the north shore of Great Slave Lake."
+          ],
+          "reveal": "It is a top aurora-viewing destination thanks to its clear skies, and in winter an ice road runs across the lake.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "locations": [
         {
           "answer": "High River",
-          "province": "AB",
+          "province": "Alberta",
           "lat": 50.583,
           "lon": -113.869,
-          "question": "After a major June 2013 flood, this foothills town built an extensive system of dikes and other flood protection. Television viewers may know its streets as the fictional town of Hudson. Where are you?",
+          "question": "After a major flood, this town built an extensive system of dikes and other flood protection. Television viewers may know its streets as the fictional town of Hudson. Where are you?",
           "clues": [
-            "Look south of Calgary, beside a river fed by the eastern slopes of the Rockies.",
+            "You’re in the foothills. Here, air piling up along the Rockies can lead to some really massive storms.",
             "Maggie’s Diner from Heartland is a local filming landmark.",
-            "Find the town on the Highwood River, south of Okotoks and just west of Highway 2."
+            "By the name of this town alone, you’d think it floods all the time. Look south of Calgary, along the Highwood River."
           ],
-          "reveal": "High River’s post-2013 work includes about seven kilometres of dikes. Its real flood history sits alongside a fictional identity: the town appears as Hudson in Heartland. It is a useful example of how a familiar filming location can also tell a local adaptation story.",
+          "reveal": "In June 2013, flooding forced approximately 13,400 people to evacuate High River. Thousands of homes, businesses and vehicles were damaged or lost, and provincial authorities assessed more than half the town’s homes as uninhabitable.",
           "sources": [
-            "https://highriver.ca/services/fire-protective-services/emergency-management/flood-preparedness-protection",
-            "https://www.museumofthehighwood.com/exhibits/heartland"
+            "https://highriver.ca/services/fire-protective-services/emergency-management/flood-preparedness-protection"
           ]
         },
         {
-          "answer": "Cap-des-Rosiers",
-          "province": "QC",
-          "lat": 48.856,
-          "lon": -64.202,
-          "question": "Near this coastal village, fog and wind can arrive quickly, and the sea moderates temperatures compared with inland places. A tall lighthouse marks the approach from the Gulf of St. Lawrence. Find the village beside Forillon.",
+          "answer": "Elie",
+          "province": "Manitoba",
+          "lat": 49.902,
+          "lon": -97.759,
+          "question": "Video and damage evidence helped investigators classify a June 2007 tornado here as Canada’s first F5. The community is small; the rating was not.",
           "clues": [
-            "Look near the eastern tip of Quebec’s Gaspé Peninsula.",
-            "Its lighthouse, built in 1858, is the tallest in Canada.",
-            "Find the village immediately north of Forillon National Park’s main peninsula, northeast of the city centre of Gaspé."
+            "Look in the Prairie province whose capital stands where the Red and Assiniboine rivers meet.",
+            "This town lies south of Lake Manitoba.",
+            "Find the community about 40 km west of Manitoba’s capital city."
           ],
-          "reveal": "Cap-des-Rosiers’ lighthouse stands about 34 metres tall. The surrounding Forillon coast is shaped by marine conditions: ocean influence can delay spring warming and soften temperature extremes. Fog is not just scenery here; it is part of the practical challenge of coastal navigation.",
+          "reveal": "Elie’s June 22, 2007 tornado became Canada’s first documented F5. Tornado ratings describe assessed damage and associated estimated wind intensity. The event used the original Fujita scale, before Canada adopted the enhanced scale.",
           "sources": [
-            "https://www.parcs.canada.ca/pn-np/qc/forillon/securite-safety/marine",
-            "https://parkscanadahistory.com/publications/forillon/guide-e.pdf",
-            "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=596"
+            "https://en.wikipedia.org/wiki/2007_Elie_tornado"
+          ]
+        },
+        {
+          "answer": "Snag",
+          "province": "Yukon",
+          "lat": 62.354,
+          "lon": -140.404,
+          "question": "On February 3, 1947, observers at an airfield here recorded −63°C. Where was this Canadian cold record measured?",
+          "clues": [
+            "Look in southwestern Yukon.",
+            "This former airfield is north of the Alaska Highway.",
+            "This isn’t a community at all, but an abandoned cold-war era airfield. Don’t just “grab” the first one you see, if you know what I mean. Which you probably don’t because you paid 300 points for this clue…"
+          ],
+          "reveal": "Snag’s record came from a remote airfield weather station. The instruments and observation were checked before the value was confirmed.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Snag,\\_Yukon"
           ]
         }
       ]
     },
     {
-      "date": "2026-11-11",
+      "date": "2026-11-26",
       "locations": [
         {
           "answer": "Banff",
-          "province": "AB",
+          "province": "Alberta",
           "lat": 51.178,
           "lon": -115.571,
           "question": "At roughly 1,400 m, winters here are long and snowy, summers are short and cool, with even a couple of days of snow per summer.",
@@ -620,8 +530,101 @@
           ]
         },
         {
+          "answer": "Baie-Saint-Paul",
+          "province": "Quebec",
+          "lat": 47.441,
+          "lon": -70.499,
+          "question": "Heavy rain on May 1, 2023, sent the Rivière du Gouffre out of its banks. The river descends through a valley before meeting the St. Lawrence. Find the town known for its artists and galleries.",
+          "clues": [
+            "Look on the north shore of the St. Lawrence, downstream from Québec City.",
+            "It is in the western part of Charlevoix, near Route 138.",
+            "Find the town at the mouth of the Rivière du Gouffre, southwest of La Malbaie."
+          ],
+          "reveal": "Baie-Saint-Paul sits at a meeting of river, mountains and estuary. Its 2023 flood affected a community better known to many visitors for art. The event offers a local example of why a river’s upstream watershed matters to a town at its mouth.",
+          "sources": [
+            "https://www.environnement.gouv.qc.ca/climat/Faits-saillants/2023/mai.htm",
+            "https://www.baiesaintpaul.com/securite/actualites/inondations-et-retablissement",
+            "https://www.tourisme-charlevoix.com/en/charlevoix/baie-saint-paul"
+          ]
+        },
+        {
+          "answer": "SGang Gwaay, Haida Gwaii",
+          "province": "British Columbia",
+          "lat": 52.098,
+          "lon": -131.217,
+          "question": "Cool, wet marine weather shapes this island village site off British Columbia’s north coast, where carved cedar poles face the sea.",
+          "clues": [
+            "The site is in Gwaii Haanas, in the southern part of Haida Gwaii.",
+            "It is a UNESCO World Heritage Site known for standing cedar poles and the remains of longhouses.",
+            "Find SGang Gwaay on Anthony Island, off the southwestern side of Moresby Island."
+          ],
+          "reveal": "SGang Gwaay preserves evidence of Haida village life and remains culturally significant to the Haida Nation. The wider archipelago’s official name changed from the Queen Charlotte Islands to Haida Gwaii in 2010.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "locations": [
+        {
+          "answer": "Revelstoke",
+          "province": "British Columbia",
+          "lat": 50.998,
+          "lon": -118.195,
+          "question": "July can bring summer weather in this town while snowfields remain on the nearby national park’s summit. Pacific air is forced upward over the Columbia Mountains, helping produce deep winter snow. Find the town below.",
+          "clues": [
+            "This is inland British Columbia, not the coastal mountains around Vancouver.",
+            "A nearby scenic road is called the Meadows-in-the-Sky Parkway.",
+            "Find the town on the Columbia River and Highway 1, west of Rogers Pass and east of Sicamous."
+          ],
+          "reveal": "Revelstoke illustrates how sharply climate can change with elevation. Parks Canada describes summit snow depths of five metres or more in March, while the valley loses its snow much earlier. The nearby mountain and the town share a name but not identical weather.",
+          "sources": [
+            "https://parks.canada.ca/pn-np/bc/revelstoke/visit/meteo-weather"
+          ]
+        },
+        {
+          "answer": "Channel-Port aux Basques",
+          "province": "Newfoundland and Labrador",
+          "lat": 47.57,
+          "lon": -59.137,
+          "question": "In September 2022, Fiona’s waves and storm surge destroyed homes in this coastal community. It is also a major arrival point for people travelling to Newfoundland by ferry. Find the port.",
+          "clues": [
+            "Look at Newfoundland’s southwestern tip, facing the Cabot Strait.",
+            "Its ferry connection runs to North Sydney in Nova Scotia.",
+            "Find Port aux Basques, at the western end of Newfoundland’s Trans-Canada Highway."
+          ],
+          "reveal": "Channel-Port aux Basques was among the communities most affected by Fiona’s coastal flooding. Storm surge raises water levels, while waves add further hazards at the shore. The ferry terminal also makes the town an important connection between Newfoundland and the mainland.",
+          "sources": [
+            "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2022.html",
+            "https://www.gov.nl.ca/ecc/files/1-Fiona-Presentation-Brian-Button.pdf",
+            "https://www.marineatlantic.ca/sailing-information/terminals/port-aux-basques-nl"
+          ]
+        },
+        {
+          "answer": "Iqaluit",
+          "province": "Nunavut",
+          "lat": 63.747,
+          "lon": -68.517,
+          "question": "Long, cold winters and a treeless tundra landscape define this Arctic community, making it easy to land planes, despite the snow that can fall in any month of the year.",
+          "clues": [
+            "Its current name, adopted in 1987, means \"place of many fish\" in Inuktitut.",
+            "Nearby Frobisher Bay has some of the largest tides in Canada, and the community was once known by that bay's name.",
+            "Find the capital of Nunavut, on southern Baffin Island."
+          ],
+          "reveal": "Iqaluit became a territorial capital when Nunavut was created in 1999. No road connects it to the rest of Canada, so people and supplies arrive by air, or by sea in the short shipping season.",
+          "sources": [
+            "https://climate.weather.gc.ca/climate_normals/index_e.html",
+            "https://www.iqaluit.ca/"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "locations": [
+        {
           "answer": "Quebec City",
-          "province": "QC",
+          "province": "Quebec",
           "lat": 46.813,
           "lon": -71.208,
           "question": "Cold, snowy winters and warm, humid summers make this one of the snowiest major cities in Canada.",
@@ -637,21 +640,194 @@
           ]
         },
         {
-          "answer": "Iqaluit",
-          "province": "NU",
-          "lat": 63.747,
-          "lon": -68.517,
-          "question": "Long, cold winters and a treeless tundra landscape define this Arctic community, where snow can fall in any month of the year.",
+          "answer": "Cap-des-Rosiers",
+          "province": "Quebec",
+          "lat": 48.856,
+          "lon": -64.202,
+          "question": "Near this coastal village, fog and wind can arrive quickly, and the sea moderates temperatures compared with inland places. A tall lighthouse marks the approach from the Gulf of St. Lawrence. Find the village beside Forillon.",
           "clues": [
-            "Its current name, adopted in 1987, means \"place of many fish\" in Inuktitut.",
-            "Nearby Frobisher Bay has some of the largest tides in Canada, and the community was once known by that bay's name.",
-            "Find the capital of Nunavut, on southern Baffin Island."
+            "Look near the eastern tip of Quebec’s Gaspé Peninsula.",
+            "Its lighthouse, built in 1858, is the tallest in Canada.",
+            "Find the village immediately north of Forillon National Park’s main peninsula, northeast of the city centre of Gaspé."
           ],
-          "reveal": "Iqaluit became a territorial capital when Nunavut was created in 1999. No road connects it to the rest of Canada, so people and supplies arrive by air, or by sea in the short shipping season.",
+          "reveal": "Cap-des-Rosiers’ lighthouse stands about 34 metres tall. The surrounding Forillon coast is shaped by marine conditions: ocean influence can delay spring warming and soften temperature extremes. Fog is not just scenery here; it is part of the practical challenge of coastal navigation.",
           "sources": [
-            "https://climate.weather.gc.ca/climate_normals/index_e.html",
-            "https://www.iqaluit.ca/"
+            "https://www.parcs.canada.ca/pn-np/qc/forillon/securite-safety/marine",
+            "https://parkscanadahistory.com/publications/forillon/guide-e.pdf",
+            "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=596"
           ]
+        },
+        {
+          "answer": "Tuktoyaktuk",
+          "province": "Northwest Territories",
+          "lat": 69.4509,
+          "lon": -133.0358,
+          "question": "In this coastal community, homes have been moved to higher ground as erosion eats into the shoreline. Nearby hills have cores of ice rather than rock. Where are you?",
+          "clues": [
+            "Look on the mainland coast of the western Canadian Arctic.",
+            "The nearby ice-cored hills are called pingos. An all-season road from Inuvik reached this community in 2017.",
+            "Follow the highway north from Inuvik to its end on the Beaufort Sea coast, east of the Mackenzie Delta."
+          ],
+          "reveal": "Tuktoyaktuk’s coastal erosion has prompted the relocation of residents from its exposed peninsula to higher ground within the community. Nearby Ibyuk Pingo rises 49 metres above the tundra, making it Canada’s tallest pingo. The all-season highway from Inuvik opened on November 15, 2017; before then, land access depended on a winter ice road.",
+          "sources": [
+            "https://www.canada.ca/en/crown-indigenous-relations-northern-affairs/news/2020/07/hamlet-of-tuktoyaktuk-climate-change-and-coastal-erosion.html"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "locations": [
+        {
+          "answer": "Saskatoon",
+          "province": "Saskatchewan",
+          "lat": 52.133,
+          "lon": -106.67,
+          "question": "Starring in ClimateData.ca’s Drought and Agriculture case study, this Prairie city is one of Canada’s sunniest large cities, but its winters are just as extreme, with a record low of around -50°C.",
+          "clues": [
+            "It is not the provincial capital, even though many people assume it is.",
+            "The city’s name comes from a Cree word for a purple berry that grows wild on the Prairies.",
+            "Home to the University of Saskatchewan and set along the South Saskatchewan River."
+          ],
+          "reveal": "The river valley cuts through flat, dry grassland, and the city is known for its many bridges.",
+          "sources": [
+            "https://climate.weather.gc.ca"
+          ]
+        },
+        {
+          "answer": "Moosonee",
+          "province": "Ontario",
+          "lat": 51.277,
+          "lon": -80.646,
+          "question": "As indicated in a ClimateData.ca case study, this community relies on getting a certain amount of freezing degree days in order for their winter road to open.",
+          "clues": [
+            "Every spring, the ice breaking up on a river near the southern end of James Bay can jam and flood the island community across the water from this town, forcing evacuations.",
+            "The Polar Bear Express train runs here from Cochrane.",
+            "Find the town on the Moose River, across from Moose Factory Island and close to James Bay."
+          ],
+          "reveal": "The river’s freeze-up and break-up control travel, supply and flood risk for the whole area. Moose Factory, just across the water, began as a Hudson’s Bay Company post in the 1670s.",
+          "sources": []
+        },
+        {
+          "answer": "Cole Harbour",
+          "province": "Nova Scotia",
+          "lat": 44.672,
+          "lon": -63.474,
+          "question": "Although this area is known for its winter sports stars, it did not appreciate the 2004 blizzard unofficially nicknamed “White Juan” that buried this Atlantic coastal region under more than 80 cm of snow in about a day, shutting down schools, roads and businesses for days.",
+          "clues": [
+            "This is a suburban community, not a small remote town, and it sits on the Atlantic coast of a provincial capital’s municipality.",
+            "Multiple hockey superstars grew up here.",
+            "Find the community just east of Halifax’s Dartmouth side, built around a tidal harbour and salt marsh, close to Lawrencetown Beach."
+          ],
+          "reveal": "The community surrounds a shallow tidal harbour and salt marsh that take the brunt of Atlantic storms, from Hurricane Juan in 2003 to winter nor’easters. The marsh helps absorb storm surge and flooding, and it’s now a protected area with walking trails.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/White_Juan"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "locations": [
+        {
+          "answer": "Niagara-on-the-Lake",
+          "province": "Ontario",
+          "lat": 43.20457,
+          "lon": -79.12806,
+          "question": "Some growers around this theatre town leave grapes on the vine until temperatures reach −8°C. A cold night can mean harvest time rather than a lost crop. Which town are we looking for?",
+          "clues": [
+            "This is wine country, in southern Ontario.",
+            "Its theatre festival takes its name from the playwright behind Pygmalion. Fort George is another local landmark.",
+            "Follow the Niagara River downstream from the falls to where it enters Lake Ontario."
+          ],
+          "reveal": "For icewine, grapes freeze naturally on the vine and are pressed while still frozen, producing a small quantity of concentrated, sweet juice. Local producer Frogpond Farm describes harvesting once temperatures reach −8°C. Niagara-on-the-Lake also became Upper Canada’s first capital in 1792, long before its wineries and Shaw Festival drew visitors.",
+          "sources": [
+            "https://www.frogpondfarm.ca/our-wines/our-ice-wines/"
+          ]
+        },
+        {
+          "answer": "Percé",
+          "province": "Quebec",
+          "lat": 48.523902,
+          "lon": -64.210738,
+          "question": "After winter storms damaged this town’s bord de l’eau, rebuilding included adding pebbles to the beach to help protect the shore. Offshore, a much larger piece of rock is the reason many visitors come.",
+          "clues": [
+            "Look on a peninsula in eastern Quebec.",
+            "Boats leave here for Bonaventure Island, where northern gannets gather in a large nesting colony.",
+            "The town shares its name with an offshore rock famous for the opening through it—the French name means “pierced.”"
+          ],
+          "reveal": "Percé’s Anse du Sud shoreline was damaged by major winter storms in 2010 and 2016. The town considered several protection options and chose to replenish the beach with pebbles. Completed in summer 2018, the project rebuilt the waterfront around a beach rather than simply replacing the old seawall. Monitoring and maintenance remain part of managing the coast.",
+          "sources": [
+            "https://changingclimate.ca/map/projet-de-protection-et-dehabilitation-du-littoral-de-lanse-du-sud-de-perce/"
+          ]
+        },
+        {
+          "answer": "Old Crow",
+          "province": "Yukon",
+          "lat": 67.56861,
+          "lon": -139.83528,
+          "question": "Solar panels here face east and west to make use of the Arctic sun’s long summer arc. The project helps a fly-in community use less diesel, despite being somewhere most people associate with total winter darkness.",
+          "clues": [
+            "Look north of the Arctic Circle, in the westernmost of Canada’s three territories.",
+            "Need a hint, wise raven? The Vuntut Gwitchin community sits on the Porcupine River, away from the Dempster Highway.",
+            "Find the settlement northwest of Eagle Plains, near where this same-named river meets the Porcupine."
+          ],
+          "reveal": "Old Crow’s solar project was developed by the Vuntut Gwitchin Government with research and utility partners. The east–west panel arrangement makes use of the summer sun’s wide path across the sky. Solar power and storage can reduce diesel generation during suitable conditions, but the long winter darkness means the community still needs another electricity source. A cold climate does not necessarily mean a poor summer solar resource.",
+          "sources": [
+            "https://www.uarctic.org/news/2020/7/old-crow-solar-energy-project-integrating-renewable-energy-sources-in-canada-s-north/"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "locations": [
+        {
+          "answer": "Nanaimo",
+          "province": "British Columbia",
+          "lat": 49.166,
+          "lon": -123.94,
+          "question": "Despite the nearby ocean’s historically moderating influence, this city’s hospitals were recently retrofitted with a future climate in mind.",
+          "clues": [
+            "Its waterfront hosts a famous race where the boats are bathtubs.",
+            "A no-bake chocolate, custard and coconut dessert bar carries this city’s name around the world.",
+            "Find the Vancouver Island city reached by ferry from Horseshoe Bay."
+          ],
+          "reveal": "Coal mining built Nanaimo in the 1800s, and the sheltered harbour and rain-shadow climate helped it grow into the central Vancouver Island hub.",
+          "sources": [
+            "https://www.bathtubbing.com/bathtub-weekend/calendar-events/"
+          ]
+        },
+        {
+          "answer": "Brandon",
+          "province": "Manitoba",
+          "lat": 49.848,
+          "lon": -99.95,
+          "question": "In spring 2011, record-high flows on the river running through this Prairie city set off a major flood fight, with dikes built up, thousands of people evacuated across the region, and the highway network cut in places.",
+          "clues": [
+            "The river flowing through this city is a tributary of the Red River, joining it in the middle of Winnipeg.",
+            "Its nickname refers to a grain crop, and its junior hockey team, the Wheat Kings, plays in the WHL.",
+            "The second-largest city in Manitoba, on the Trans-Canada Highway about 200 km west of Winnipeg, set along the Assiniboine River."
+          ],
+          "reveal": "Brandon sits in the Assiniboine valley on flat Prairie, so spring snowmelt and heavy rain can send huge volumes of water downstream. The 2011 flood showed how much the region depends on flood control, including the Shellmouth Dam upstream and the Portage Diversion downstream.",
+          "sources": [
+            "https://brandontourism.com/",
+            "https://www.gov.mb.ca/mti/wms/rrf/historical_2011.html"
+          ]
+        },
+        {
+          "answer": "Harriston",
+          "province": "Ontario",
+          "lat": 43.909,
+          "lon": -80.87,
+          "question": "Cold air blowing across the Great Lakes can dump heavy snow on this town’s farmland in the winter. Just ask Casey.",
+          "clues": [
+            "It is part of a Southwestern Ontario municipality named after a Scottish borough, not a standalone township.",
+            "The Maitland River flows through the area.",
+            "Find the town next to Palmerston, in the municipality of Minto, northwest of Guelph."
+          ],
+          "reveal": "Harriston is a farming and railway town whose weather is shaped by the Lake Huron and Georgian Bay snowbelt. It’s also where Casey grew up!",
+          "sources": []
         }
       ]
     }
