@@ -830,6 +830,262 @@
           "sources": []
         }
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "locations": [
+        {
+          "answer": "Red Deer",
+          "province": "Alberta",
+          "lat": 52.268,
+          "lon": -113.811,
+          "question": "On July 14, 2000, a violent F3 tornado tore through a lakeside campground southwest of this central Prairie city. It was among the deadliest tornadoes in Canadian history.",
+          "clues": [
+            "It sits roughly halfway between its province’s two largest cities.",
+            "Early settlers named the river here after the local elk, which they mistook for red deer.",
+            "The third-largest city in Alberta, on the Red Deer River along Highway 2, between Calgary and Edmonton."
+          ],
+          "reveal": "Central Alberta sits in one of the most tornado-prone parts of Canada, where summer heat and moisture feed severe thunderstorms. The 2000 storm struck the Pine Lake campground, about 20 km from Red Deer.",
+          "sources": [
+            "https://www.theweathernetwork.com/en/news/weather/severe/this-day-in-weather-history-july-14-2000-pine-lake-tornado"
+          ]
+        },
+        {
+          "answer": "Prince Rupert",
+          "province": "British Columbia",
+          "lat": 54.315,
+          "lon": -130.32,
+          "question": "This smaller (deep) port city is one of the rainiest cities in Canada, and rain falls here on well over 200 days annually.",
+          "clues": [
+            "Its closest neighbour across the border is in Alaska, and ferries link the two.",
+            "You can take an overnight ferry from Vancouver Island to get here.",
+            "Find the port on Kaien Island, on British Columbia’s north coast, where Highway 16 ends."
+          ],
+          "reveal": "Cold Pacific storms hit the coast and the mountains behind it, wringing out huge amounts of rain. The city was planned as the western end of the Grand Trunk Pacific Railway, and its deep, ice-free harbour made it a major port.",
+          "sources": [
+            "https://climate.weather.gc.ca/climate_normals/index_e.html"
+          ]
+        },
+        {
+          "answer": "Corner Brook",
+          "province": "Newfoundland and Labrador",
+          "lat": 48.951,
+          "lon": -57.952,
+          "question": "This west coast city is one of the snowiest in Atlantic Canada, with over 4 metres of snow in a typical winter, and its nearby mountain keeps skiers busy into spring.",
+          "clues": [
+            "It is on the island portion of its province, not on the Labrador mainland.",
+            "A pulp and paper mill has been a major employer here since the 1920s, and Marble Mountain ski resort sits nearby.",
+            "The second-largest city in Newfoundland and Labrador, at the mouth of the Humber River on the Humber Arm of the Bay of Islands."
+          ],
+          "reveal": "Moist air off the Gulf of St. Lawrence rises over the Long Range Mountains and falls as heavy snow. The city’s steep hillsides above the Humber Arm make that snow a defining part of local life.",
+          "sources": [
+            "https://climate.weather.gc.ca/climate_normals/index_e.html"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "locations": [
+        {
+          "answer": "Wiarton",
+          "province": "Ontario",
+          "lat": 44.741,
+          "lon": -81.14,
+          "question": "Every February 2, crowds gather before dawn in this town to hear whether a white rodent – the alliteratively named Willie - has seen its shadow.",
+          "clues": [
+            "The star of the festival is an albino groundhog, who could conceivably could have been named Bruce as well.",
+            "The Bruce Trail’s northern end is nearby, and the town is a gateway to a peninsula between Georgian Bay and Lake Huron.",
+            "Find the town at the head of Colpoys Bay on the Bruce Peninsula, in Ontario’s Bruce County."
+          ],
+          "reveal": "Groundhog Day tradition says that if the groundhog sees its shadow, winter lasts six more weeks. The festival draws visitors in the dead of winter, and Georgian Bay’s snow squalls make a snowy February fitting.",
+          "sources": [
+            "https://southbrucepeninsula.com/parks-recreation-culture/events-festivals/wiarton-willie/"
+          ]
+        },
+        {
+          "answer": "Slave Lake",
+          "province": "Alberta",
+          "lat": 55.285,
+          "lon": -114.769,
+          "question": "In May 2011, a wind-driven wildfire swept into this northern prairie town, forcing 7,000 people to flee and destroying roughly a third of the community. A dry spring and strong winds set the stage.",
+          "clues": [
+            "Its lake is the “Lesser” one. A Greater one lies farther north.",
+            "Highway 2 runs along the south shore of the lake, and a provincial park on the water is a popular summer spot.",
+            "Find the town on the southeastern shore of Lesser Slave Lake, roughly 250 km northwest of Edmonton."
+          ],
+          "reveal": "Slave Lake shows how fast wildfire can move when dry, windy weather meets a community built next to boreal forest. The 2011 fire led to lasting changes in how Alberta communities plan for wildfire and evacuation.",
+          "sources": [
+            "https://globalnews.ca/news/121169/slave-lake-fire-timeline-2/",
+            "https://en.wikipedia.org/wiki/2011_Slave_Lake_wildfire"
+          ]
+        },
+        {
+          "answer": "Squamish",
+          "province": "British Columbia",
+          "lat": 49.702,
+          "lon": -123.155,
+          "question": "At the head of a long, steep-sided fjord, this town is known for its winds. Cold air from the interior funnels down the inlet in winter, and summer afternoon breezes draw kiteboarders and windsurfers. Bald eagles also gather along a nearby river each winter.",
+          "clues": [
+            "A giant granite monolith, the Stawamus Chief, towers over the town and is a world-famous climbing destination.",
+            "It sits between a big coastal city and a famous ski resort that hosted Olympic events..",
+            "Find the town at the north end of Howe Sound, on the Sea-to-Sky Highway between Vancouver and Whistler."
+          ],
+          "reveal": "The fjord channels air like a funnel, so wind direction and strength change sharply from the open sound to the town. The winter eagle gathering in Brackendale is among the largest in the world.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "locations": [
+        {
+          "answer": "Regina",
+          "province": "Saskatchewan",
+          "lat": 50.445,
+          "lon": -104.619,
+          "question": "On June 30, 1912, a violent tornado tore through this Prairie city’s downtown. It remains the deadliest tornado in Canadian history. Where are we?",
+          "clues": [
+            "It’s the provincial capital, so don’t pick the bigger city to the northwest.",
+            "Wascana Centre, one of the largest urban parks in North America, surrounds a man-made lake beside the legislature.",
+            "The city’s name is Latin for “queen,” and it’s home to the RCMP’s training academy."
+          ],
+          "reveal": "The 1912 storm struck on a hot, humid afternoon -  a classic Prairie tornado setup. The city, then called “Pile of Bones” in a translation of its earlier Cree name, was still young and growing fast when it hit.",
+          "sources": [
+            "https://web.archive.org/web/20071001062729/http://www.collectionscanada.ca/sos/002028-3300-e.html?PHPSESSID=gjc8q31s0iq0rurk1v815uqg66"
+          ]
+        },
+        {
+          "answer": "Peterborough",
+          "province": "Ontario",
+          "lat": 44.304,
+          "lon": -78.32,
+          "question": "In July 2004, an intense downpour sent a river through this Ontario city’s downtown, flooding streets, homes and businesses and causing tens of millions of dollars in damage.",
+          "clues": [
+            "Boats here are lifted up and down by a giant hydraulic lift, billed as the highest of its kind in the world.",
+            "Look in south-central Ontario, in the Kawarthas, about 125 km northeast of Toronto.",
+            "This city is on the Otonabee River and the Trent-Severn Waterway, and is home to Trent University."
+          ],
+          "reveal": "Slow-moving storms stalled over the area on July 15, 2004, dropping a huge amount of rain in a short time. The Otonabee River, which the Lift Locks sit on, rose quickly. The flood is still the reference point for flood planning in the Kawarthas.",
+          "sources": []
+        },
+        {
+          "answer": "Kuujjuaq",
+          "province": "Quebec",
+          "lat": 58.096,
+          "lon": -68.404,
+          "question": "Unlike many communities in the Canadian North, this one sits where the tundra begins to give way to scattered trees, but winters are still long and cold. Tides in the nearby bay are among the largest in the world, and no road connects the community to the rest of its province.",
+          "clues": [
+            "Look in Nunavik, in northern Quebec, well north of any highway.",
+            "This is the largest community on Ungava Bay and an air hub for the region. Its name means “great river” in Inuktitut.",
+            "Find the village on the Koksoak River, a short distance upstream from the river’s mouth on Ungava Bay."
+          ],
+          "reveal": "Ungava Bay’s funnel shape amplifies the tides, much like the Bay of Fundy, so the Koksoak River’s water level and ice conditions change dramatically through the day. Because the community has no road link, flights and the short summer sealift carry nearly everything in.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "locations": [
+        {
+          "answer": "Niagara Falls",
+          "province": "Ontario",
+          "lat": 43.089,
+          "lon": -79.084,
+          "question": "In the winter of 1848, a wind-driven ice jam at the eastern end of Lake Erie choked off the river upstream, and the famous cascade here dwindled to a trickle for about a day or more. Even in normal winters, its spray freezes onto everything nearby, and ice can pile up below. Where are we?",
+          "clues": [
+            "Clifton Hill’s tourist attractions and its reputation as a honeymoon destination draw millions of visitors each year.",
+            "You’re in southern Ontario, on the border with the United States.",
+            "Find the city beside Horseshoe Falls, on the Canadian side of the Niagara River. It is a short drive from the wine-country town in your earlier rounds."
+          ],
+          "reveal": "The falls don’t freeze solid, because so much water keeps moving, but frozen mist builds up around them. In rare very cold winters, an “ice bridge” has formed in the gorge below.",
+          "sources": []
+        },
+        {
+          "answer": "Calgary",
+          "province": "Alberta",
+          "lat": 51.045,
+          "lon": -114.057,
+          "question": "On June 13, 2020, a violent supercell dropped enormous hailstones on this city’s northeast neighbourhoods, smashing windows, shredding siding and wrecking thousands of vehicles. It became one of the costliest disasters in Canadian history.",
+          "clues": [
+            "You’re in the foothills, where the Prairies start to rise toward the Rockies.",
+            "Each July, this city hosts a famous rodeo and exhibition known as “The Greatest Outdoor Show on Earth.”",
+            "The largest city in Alberta, at the meeting of the Bow and Elbow rivers, and host of the 1988 Winter Olympics."
+          ],
+          "reveal": "The foothills of southern Alberta are part of “Hailstorm Alley,” where hot, humid air and strong storms regularly produce large hail. The 2020 storm damaged so many roofs and cars that it prompted new research and discussion on hail-resistant building materials.",
+          "sources": [
+            "https://www.ibc.ca/news-insights/news/cost-of-july-calgary-hailstorm-almost-double-initial-estimates"
+          ]
+        },
+        {
+          "answer": "Hay River",
+          "province": "Northwest Territories",
+          "lat": 60.816,
+          "lon": -115.799,
+          "question": "In May 2022, spring ice on the river beside this northern town broke up and jammed, sending floodwater through the community. Most of its residents had to evacuate.",
+          "clues": [
+            "Look on the south shore of a huge lake in the Northwest Territories.",
+            "This is a major transportation hub for the territory, where barges are loaded for trips down the Mackenzie River.",
+            "Find the town at the mouth of a river that shares its name, on the south shore of Great Slave Lake, at the end of the Mackenzie Highway."
+          ],
+          "reveal": "Rivers here flow north, so spring thaw reaches the upstream, southern stretches first while ice farther downstream is still frozen. Meltwater piles up behind the ice, and jams can send water over the banks very quickly.",
+          "sources": [
+            "https://www.cbc.ca/news/canada/north/hay-river-flood-evacuation-may-12-2022-1.6450325"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "locations": [
+        {
+          "answer": "Ottawa",
+          "province": "Ontario",
+          "lat": 45.425,
+          "lon": -75.699,
+          "question": "A city known for numerous winter attractions that depend on how many days are cold enough has seen mild winters have shorten this season, much to the dismay of those who like to skate to work.",
+          "clues": [
+            "Each spring, a festival of tulips fills the city’s parks, a tradition that began with a gift from the Dutch royal family.",
+            "It sits on the Ontario side of a river that forms the border with Quebec.",
+            "Canada’s capital city, home to Parliament Hill and the Rideau Canal."
+          ],
+          "reveal": "The skateway’s season depends on a run of days well below freezing, which makes it a visible sign of how winter is changing. The canal is also a UNESCO World Heritage Site, and it doubles as a boat route in summer.",
+          "sources": []
+        },
+        {
+          "answer": "Kamloops",
+          "province": "British Columbia",
+          "lat": 50.674,
+          "lon": -120.327,
+          "question": "Tucked in the rain shadow of the Coast Mountains, this southern interior city gets only a few hundred millimetres of precipitation a year, with sagebrush and dry grassland on the surrounding hills. During the June 2021 heat dome, it was among the places in the province where temperatures soared past 40°C.",
+          "clues": [
+            "It’s in B.C., but it isn’t on the coast and it’s much drier than you’d expect from the province’s reputation.",
+            "It calls itself the “Tournament Capital of Canada” for the many sporting events it hosts, and its name is often linked to a word meaning “where the rivers meet.”",
+            "Find the city where the North and South Thompson rivers join, along the Trans-Canada Highway, east of Cache Creek and west of Sicamous."
+          ],
+          "reveal": "Mountains to the west wring out most of the Pacific moisture before it reaches the valley, leaving a semi-arid climate that is hot in summer and fairly mild in winter. That dryness is also why wildfire smoke and drought are regular concerns in the region.",
+          "sources": [
+            "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=kamloops&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=1163780&dispBack=1"
+          ]
+        },
+        {
+          "answer": "Cambridge Bay",
+          "province": "Nunavut",
+          "lat": 69.117,
+          "lon": -105.06,
+          "question": "Ships heading through the Northwest Passage often stop at this treeless Arctic hamlet, and the thickness and extent of the sea ice decide when the shipping window opens and closes. The Canadian High Arctic Research Station here studies how changing ice, permafrost and weather affect the North.",
+          "clues": [
+            "Roald Amundsen’s old polar ship, the Maud, ended its days in the bay here, but was towed back to Norway in 2018. A national research station opened here in 2019.",
+            "Look in the central Canadian Arctic, in the Kitikmeot region of Nunavut.",
+            "Find the hamlet on the southeast coast of Victoria Island, about 1,300 km northwest of Iqaluit’s longitude, well north of the Arctic Circle."
+          ],
+          "reveal": "The bay is a natural stopping point on the Northwest Passage, and shrinking summer sea ice has made the route easier to navigate in recent years. The Canadian High Arctic Research Station here studies how changing ice, permafrost and weather affect the North.",
+          "sources": [
+            "https://evoqarchitecture.com/en/projects/canadian-high-arctic-research-station-chars"
+          ]
+        }
+      ]
     }
   ]
 }
