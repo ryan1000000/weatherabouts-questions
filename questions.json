@@ -894,7 +894,7 @@
           "lon": -81.14,
           "question": "Every February 2, crowds gather before dawn in this town to hear whether a white rodent – the alliteratively named Willie - has seen its shadow.",
           "clues": [
-            "The star of the festival is an albino groundhog, who could conceivably could have been named Bruce as well.",
+            "The star of the festival is an albino groundhog, who conceivably could have been named Bruce as well.",
             "The Bruce Trail’s northern end is nearby, and the town is a gateway to a peninsula between Georgian Bay and Lake Huron.",
             "Find the town at the head of Colpoys Bay on the Bruce Peninsula, in Ontario’s Bruce County."
           ],
@@ -928,7 +928,7 @@
           "question": "At the head of a long, steep-sided fjord, this town is known for its winds. Cold air from the interior funnels down the inlet in winter, and summer afternoon breezes draw kiteboarders and windsurfers. Bald eagles also gather along a nearby river each winter.",
           "clues": [
             "A giant granite monolith, the Stawamus Chief, towers over the town and is a world-famous climbing destination.",
-            "It sits between a big coastal city and a famous ski resort that hosted Olympic events..",
+            "It sits between a big coastal city and a famous ski resort that hosted Olympic events.",
             "Find the town at the north end of Howe Sound, on the Sea-to-Sky Highway between Vancouver and Whistler."
           ],
           "reveal": "The fjord channels air like a funnel, so wind direction and strength change sharply from the open sound to the town. The winter eagle gathering in Brackendale is among the largest in the world.",
@@ -1015,7 +1015,7 @@
           ],
           "reveal": "The foothills of southern Alberta are part of “Hailstorm Alley,” where hot, humid air and strong storms regularly produce large hail. The 2020 storm damaged so many roofs and cars that it prompted new research and discussion on hail-resistant building materials.",
           "sources": [
-            "https://www.ibc.ca/news-insights/news/cost-of-july-calgary-hailstorm-almost-double-initial-estimates"
+            "https://www.cbc.ca/news/canada/calgary/calgary-hailstorm-costly-damage-1.5642317"
           ]
         },
         {
@@ -1078,12 +1078,61 @@
           "clues": [
             "Roald Amundsen’s old polar ship, the Maud, ended its days in the bay here, but was towed back to Norway in 2018. A national research station opened here in 2019.",
             "Look in the central Canadian Arctic, in the Kitikmeot region of Nunavut.",
-            "Find the hamlet on the southeast coast of Victoria Island, about 1,300 km northwest of Iqaluit’s longitude, well north of the Arctic Circle."
+            "Find the hamlet on the southeast coast of Victoria Island, well north of the Arctic Circle."
           ],
-          "reveal": "The bay is a natural stopping point on the Northwest Passage, and shrinking summer sea ice has made the route easier to navigate in recent years. The Canadian High Arctic Research Station here studies how changing ice, permafrost and weather affect the North.",
+          "reveal": "The bay is a natural stopping point on the Northwest Passage, and shrinking summer sea ice has made the route easier to navigate in recent years.",
           "sources": [
             "https://evoqarchitecture.com/en/projects/canadian-high-arctic-research-station-chars"
           ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "locations": [
+        {
+          "answer": "Lytton",
+          "province": "British Columbia",
+          "lat": 50.231,
+          "lon": -121.581,
+          "question": "On three straight days in late June 2021, a heat dome pushed this tiny canyon village to new national records, peaking at 49.6°C. The next day, a wildfire destroyed most of the community. Where are we?",
+          "clues": [
+            "Look in the dry interior of British Columbia, well inland from the coast.",
+            "Two rivers meet here, one muddy and one clearer, and their colours run side by side for a stretch.",
+            "Find the village in the Fraser Canyon where the Thompson River joins the Fraser, on Highway 1 between Boston Bar and Spences Bridge."
+          ],
+          "reveal": "The 2021 heat dome set Canada's heat record three days in a row, and the fire the following day destroyed most of the village. The canyon's dry, sheltered setting helps explain why it can get so hot.",
+          "sources": [
+            "https://www.canada.ca/en/environment-climate-change/services/top-ten-weather-stories/2021.html"
+          ]
+        },
+        {
+          "answer": "Sept-Îles",
+          "province": "Quebec",
+          "lat": 50.2,
+          "lon": -66.38,
+          "question": "Cold air and storms off the Gulf of St. Lawrence give this North Shore city around three metres of snow in a typical winter, and ice can linger in its bay well into spring. Which city are we looking for?",
+          "clues": [
+            "Look on the north shore of the St. Lawrence, far downstream from Quebec City.",
+            "Its name is French for the group of small islands that shelter its bay. It is also a major port for shipping iron ore.",
+            "Find the Côte-Nord city on Route 138, east of Baie-Comeau, where a railway runs north toward Labrador."
+          ],
+          "reveal": "Sheltered by its islands, the deep bay makes a natural harbour, and heavy snow and long winters are part of life here. The nearby Innu community of Uashat mak Mani-utenam shares the bay.",
+          "sources": []
+        },
+        {
+          "answer": "Kapuskasing",
+          "province": "Ontario",
+          "lat": 49.417,
+          "lon": -82.433,
+          "question": "In a flat clay belt in northeastern Ontario, this town's January days stay well below -10°C on average. The town was planned in the 1920s around a paper mill and is laid out around a circular street pattern. Where are we?",
+          "clues": [
+            "You're in the north of a province better known for its southern cities, on Highway 11.",
+            "Its name comes from a Cree phrase commonly translated as \"bend in the river.\"",
+            "Find the town on the Kapuskasing River, west of Cochrane and east of Hearst."
+          ],
+          "reveal": "Cold air masses sweep south across the flat clay belt with little to slow them, so winters are long and bitter. The planned layout and the mill reflect the town's origin as a company-built community.",
+          "sources": []
         }
       ]
     }
