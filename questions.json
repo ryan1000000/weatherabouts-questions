@@ -1162,8 +1162,8 @@
           "lon": -128.603,
           "question": "Pacific storms that drench the coast keep pushing inland through a gap in the Coast Mountains, and this northwestern city gets well over two metres of snow in a typical winter. Though with its name, you'd think it would be flat.",
           "clues": [
-            "Look in the northwest corner of British Columbia, 100+km inland from the Pacific. The city is named for the benches of land along the river.",
-            "The city is named for the benches of land along the river. The rare white-coated Kermode, or \"spirit bear” lives in the surrounding region.",
+            "Look in the northwest corner of British Columbia, 100+km inland from the Pacific. The rare white-coated Kermode, or \"spirit bear” lives in the surrounding region.",
+            "The city is named for the benches of land along the river.",
             "Find the city on the Skeena River, on Highway 16 east of Prince Rupert."
           ],
           "reveal": "The Skeena valley is a corridor where moist Pacific air meets colder air from the interior, so the same storm can be rain at the coast and heavy snow here.",
@@ -1174,7 +1174,7 @@
           "province": "Manitoba",
           "lat": 54.768,
           "lon": -101.878,
-          "question": "“The City Built on Rock” was built over bare Canadian Shield around a copper and zinc mine. It’s name bears a resemblance to some footwear that you would not want to be wearing during its long cold winters.",
+          "question": "“The City Built on Rock” was built over bare Canadian Shield around a copper and zinc mine. Its name bears a resemblance to some footwear that you would not want to be wearing during its long cold winters.",
           "clues": [
             "The town straddles a provincial border, and its twin community is just across the line.",
             "Its name comes from a character in an early 1900s pulp novel, and a giant statue of that character greets visitors.",
