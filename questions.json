@@ -1135,6 +1135,252 @@
           "sources": []
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "locations": [
+        {
+          "answer": "Edmonton",
+          "province": "Alberta",
+          "lat": 53.546,
+          "lon": -113.49,
+          "question": "On July 31, 1987, a violent F4 tornado tore through this city's east side and across its industrial area. The day became known as \"Black Friday.\"",
+          "clues": [
+            "It is a provincial capital, and it sits farther north than any other Canadian city of its size.",
+            "It is home to one of the world's largest shopping malls, which has an indoor amusement park and a wave pool.",
+            "The capital of Alberta, on the North Saskatchewan River, home to the Oilers."
+          ],
+          "reveal": "Central Alberta is one of the most tornado-prone parts of Canada. The 1987 storm hit during a hot, humid afternoon and remains one of the deadliest tornadoes in the country's history.",
+          "sources": [
+            "https://edmontonjournal.com/gallery/gallery-black-friday-remembered-through-images/"
+          ]
+        },
+        {
+          "answer": "Terrace",
+          "province": "British Columbia",
+          "lat": 54.516,
+          "lon": -128.603,
+          "question": "Pacific storms that drench the coast keep pushing inland through a gap in the Coast Mountains, and this northwestern city gets well over two metres of snow in a typical winter. Though with its name, you'd think it would be flat.",
+          "clues": [
+            "Look in the northwest corner of British Columbia, 100+km inland from the Pacific. The city is named for the benches of land along the river.",
+            "The city is named for the benches of land along the river. The rare white-coated Kermode, or \"spirit bear” lives in the surrounding region.",
+            "Find the city on the Skeena River, on Highway 16 east of Prince Rupert."
+          ],
+          "reveal": "The Skeena valley is a corridor where moist Pacific air meets colder air from the interior, so the same storm can be rain at the coast and heavy snow here.",
+          "sources": []
+        },
+        {
+          "answer": "Flin Flon",
+          "province": "Manitoba",
+          "lat": 54.768,
+          "lon": -101.878,
+          "question": "“The City Built on Rock” was built over bare Canadian Shield around a copper and zinc mine. It’s name bears a resemblance to some footwear that you would not want to be wearing during its long cold winters.",
+          "clues": [
+            "The town straddles a provincial border, and its twin community is just across the line.",
+            "Its name comes from a character in an early 1900s pulp novel, and a giant statue of that character greets visitors.",
+            "Find the mining town in northern Manitoba, north of The Pas, next to Creighton, Saskatchewan."
+          ],
+          "reveal": "The thin soil and exposed rock of the Canadian Shield, plus the cold, continental subarctic climate, shaped how the town grew.",
+          "sources": [
+            "https://canadiangeographic.ca/articles/the-essential-itinerary-flin-flon-manitoba/"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "locations": [
+        {
+          "answer": "Fredericton",
+          "province": "New Brunswick",
+          "lat": 45.964,
+          "lon": -66.643,
+          "question": "In both 2018 and 2019, spring snowmelt and heavy rain flooded streets, roads and low-lying neighbourhoods in this provincial capital.",
+          "clues": [
+            "It is a capital city, but not the largest city in its province.",
+            "Its famous art gallery holds a well-known painting by Salvador Dalí.",
+            "Find the capital of New Brunswick, on the Saint John River, home to the University of New Brunswick."
+          ],
+          "reveal": "The Saint John River drains a huge area stretching into Quebec and Maine, so spring melt upstream can raise water levels far downstream. The city's riverside setting makes flood planning a regular concern.",
+          "sources": [
+            "https://beaverbrookartgallery.org/exhibition/dali-chapel/",
+            "https://www.fredericton.ca/flooding"
+          ]
+        },
+        {
+          "answer": "Sault Ste. Marie",
+          "province": "Ontario",
+          "lat": 46.521,
+          "lon": -84.346,
+          "question": "Cold air sweeping across the open water of Lake Superior picks up moisture and dumps around three metres of snow a year on this northern Ontario city, which sits in one of the province's snowiest corners.",
+          "clues": [
+            "A scenic tour train runs north from here into Agawa Canyon, and it is especially popular during the fall colours.",
+            "The northeastern end of the largest of the Great Lakes by area.",
+            "Find the Ontario city on the St. Marys River, across an international bridge from its American namesake in Michigan. Locals shorten its name to \"the Soo.\""
+          ],
+          "reveal": "Lake-effect snow forms when cold air crosses warmer lake water, and the hills east of Lake Superior force it upward so it falls as heavy snow.",
+          "sources": []
+        },
+        {
+          "answer": "Rimouski",
+          "province": "Quebec",
+          "lat": 48.449,
+          "lon": -68.523,
+          "question": "Storm surges and ice on the St. Lawrence Estuary have eaten away at this south-shore city's coastline, and a major storm in December 2010 flooded parts of its waterfront.",
+          "clues": [
+            "A museum at a nearby lighthouse tells the story of the Empress of Ireland, an ocean liner that sank here in 1914, and a Canadian Navy submarine is open for tours.",
+            "East of Quebec City, in the Bas-Saint-Laurent region.",
+            "Find the city at the mouth of the Rimouski River, roughly 300 km northeast of Quebec City, on Route 132."
+          ],
+          "reveal": "Where the St. Lawrence widens into a vast estuary, high tides, storm surge and moving ice combine to erode the shoreline. Coastal defences, buffer zones and managed retreat are part of how the region adapts.",
+          "sources": [
+            "https://www.cbc.ca/news/canada/montreal/st-lawrence-flood-relief-coming-from-que-1.958433"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "locations": [
+        {
+          "answer": "Montreal",
+          "province": "Quebec",
+          "lat": 45.502,
+          "lon": -73.567,
+          "question": "In January 1998, several days of freezing rain coated trees and power lines in ice. Millions of people lost power for days or weeks in bitter cold, and soldiers were deployed to help.",
+          "clues": [
+            "It's the largest city in its province, but not the capital.",
+            "The city is named after a mountain in the middle of the island, topped with a large cross.",
+            "Find the island city where the St. Lawrence and Ottawa rivers meet, known for its underground city and its bagels."
+          ],
+          "reveal": "The 1998 ice storm is among the costliest natural disasters in Canadian history. Warm air riding over a shallow layer of freezing air near the ground produced days of freezing rain, and some rural communities south of the city waited weeks for power.",
+          "sources": []
+        },
+        {
+          "answer": "Prince George",
+          "province": "British Columbia",
+          "lat": 53.917,
+          "lon": -122.749,
+          "question": "In a river valley in central British Columbia, winter cold snaps can drop well below -30°C, and temperature inversions trap cold air and the steam from pulp mills under a lid of warmer air above. Just ask Tabrez.",
+          "clues": [
+            "Look in the northern half of British Columbia's interior, far from the coast.",
+            "It calls itself B.C.'s \"Northern Capital,\" and its junior hockey team is the Cougars.",
+            "Find the city where the Fraser and Nechako rivers meet, at the junction of Highways 16 and 97, home to the University of Northern British Columbia."
+          ],
+          "reveal": "On calm winter nights, cold, dense air settles in the valley bottom beneath a warmer layer, so temperatures can be far lower in town than on the hills around it. The same trapped air can make smoke and mill emissions linger.",
+          "sources": []
+        },
+        {
+          "answer": "Grise Fiord",
+          "province": "Nunavut",
+          "lat": 76.417,
+          "lon": -82.893,
+          "question": "This “south coast” polar desert receives very little precipitation, and the sun stays below the horizon for more than three months each winter. Ships can reach it only briefly each summer, when the sea ice breaks up.",
+          "clues": [
+            "Its Inuktitut name, Aujuittuq, is often translated as \"place that never thaws.\"",
+            "Look in the High Arctic of Nunavut, farther north than Resolute.",
+            "Find the hamlet on the southern coast of Ellesmere Island, on Jones Sound, often called Canada's northernmost civilian community."
+          ],
+          "reveal": "At about 76°N, the community sits in a cold, dry polar desert where the sea ice controls access. Most supplies arrive by air, with a short sealift season in summer.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "locations": [
+        {
+          "answer": "Kelowna",
+          "province": "British Columbia",
+          "lat": 49.888,
+          "lon": -119.496,
+          "question": "Twice in 20 years, in 2003 and again in 2023, hot, dry weather and strong winds have driven wildfires into the hills around this lakeside city, forcing thousands of people to evacuate.",
+          "clues": [
+            "Look in the southern interior of British Columbia, in a valley known for orchards and vineyards.",
+            "A legendary lake monster named Ogopogo is said to lurk in the water here.",
+            "Find the city on the east shore of Okanagan Lake, across a floating bridge from West Kelowna."
+          ],
+          "reveal": "The Okanagan's hot, dry summers dry out the forested hillsides, and fire seasons here have grown more intense. The lake is a major draw for visitors in summer.",
+          "sources": []
+        },
+        {
+          "answer": "Thompson",
+          "province": "Manitoba",
+          "lat": 55.743,
+          "lon": -97.855,
+          "question": "Not to be confused with a river that flows through southern BC, this town that was built around a nickel mine in the 1950s sits in northern Manitoba’s boreal forest.",
+          "clues": [
+            "It was named after the chairman of the mining company that built it, and it calls itself the \"Hub of the North.\"",
+            "A BC university was named after the aforementioned river.",
+            "Find the city on the Burntwood River, on Highway 6, roughly 700 km north of Winnipeg."
+          ],
+          "reveal": "Cold, dry Arctic air masses flow south across the flat boreal forest with little to stop them, so winters here are long and bitter. The nickel deposits that built the city are why it exists in such a remote place.",
+          "sources": []
+        },
+        {
+          "answer": "Happy Valley-Goose Bay",
+          "province": "Newfoundland and Labrador",
+          "lat": 53.302,
+          "lon": -60.327,
+          "question": "In central Labrador, this community typically gets over four metres of snow a winter, and its air base has been used as a stopover for aircraft heading across the Atlantic.",
+          "clues": [
+            "The largest city in Labrador by a very small margin.",
+            "Its name combines two places, and its airport was used for decades for low-level military flight training.",
+            "Find the town at the head of Lake Melville in central Labrador, near the mouth of the Churchill River."
+          ],
+          "reveal": "Labrador's subarctic climate, plus Atlantic storms tracking over it, produces heavy snow and long winters. The community grew from an air base built during the war.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "locations": [
+        {
+          "answer": "Vancouver",
+          "province": "British Columbia",
+          "lat": 49.283,
+          "lon": -123.121,
+          "question": "In November 2021, a powerful atmospheric river dumped huge amounts of rain on southern British Columbia. Flooding and landslides cut the highways and rail lines linking this Pacific port city to the rest of Canada for days.",
+          "clues": [
+            "It's the largest city in its province, but not the capital.",
+            "A seawall loops around Stanley Park, and Granville Island has a famous public market.",
+            "Find the big port city on Burrard Inlet, backed by the North Shore mountains, at the mouth of the Fraser River."
+          ],
+          "reveal": "An atmospheric river is a long, narrow band of moisture flowing from the Pacific. In this one, the rain fell on already-wet ground, triggering floods and slides along the mountain highways, so supply routes to the coast failed for days.",
+          "sources": []
+        },
+        {
+          "answer": "Halifax",
+          "province": "Nova Scotia",
+          "lat": 44.649,
+          "lon": -63.575,
+          "question": "In December 1917, a huge explosion in this harbour devastated the city's north end. The next day, a blizzard dumped snow and buried the ruins, slowing rescue and relief efforts.",
+          "clues": [
+            "Look on the Atlantic coast, in a Maritime province.",
+            "A star-shaped fortress on a hill overlooks the harbour, and a cannon there fires daily at noon.",
+            "Find the capital of Nova Scotia, on a large natural harbour on the province's Atlantic coast."
+          ],
+          "reveal": "The blizzard arrived the day after the explosion, so the survivors faced snow and cold on top of the destruction. Help had to come in by train and ship, and the storm delayed it.",
+          "sources": []
+        },
+        {
+          "answer": "Whitehorse",
+          "province": "Yukon",
+          "lat": 60.721,
+          "lon": -135.055,
+          "question": "Sheltered in the rain shadow of nearby mountains, this northern capital gets less than 300 mm of precipitation a year, so winters are cold but bright and dry. In summer, daylight stretches to about 19 hours.",
+          "clues": [
+            "Look in the Yukon, where more than half of the territory's residents live in one community.",
+            "A restored sternwheeler, the SS Klondike, sits by the river.",
+            "Find the capital of the Yukon, on the Yukon River and the Alaska Highway in the south of the territory."
+          ],
+          "reveal": "The St. Elias Mountains wring most of the moisture out of Pacific storms before they reach the interior, leaving the city much drier than the coast. It became the territorial capital in 1953, taking over from Dawson City.",
+          "sources": [
+            "https://climate.weather.gc.ca/climate_normals/results_1991_2020_e.html?searchType=stnName_1991&txtStationName_1991=whitehorse&searchMethod=contains&txtCentralLatMin=0&txtCentralLatSec=0&txtCentralLongMin=0&txtCentralLongSec=0&climate_id=2101300&dispBack=1"
+          ]
+        }
+      ]
     }
   ]
 }
